@@ -103,12 +103,14 @@ Recruiter feedback works on the current run only. A rejection such as Kafka work
 
 Offline: 20 runs per brief. Live: 1 run per brief on Groq, 2026-12-05.
 
-| System | P@5 | R@5 | nDCG@5 | Violations | LLM calls / run | Cost / run | Median / P95 latency |
-|---|---|---|---|---|---|---|---|
-| Baseline: one BM25 search + keyword judge | 0.65 | 0.83 | 0.767 | 2 | 0 | $0 | 4.5 / 9.6 ms |
-| Improved: agent, rules policy | 1.00 | 1.00 | 0.926 | 0 | 0 | $0 | 15.9 / 27.4 ms |
-| Baseline: one search + LLM judges each candidate | 0.66 | 0.78 | 0.749 | 1 | 10 | $0.0016 | 3.8 / 3.9 s |
-| Improved: agent, LLM policy (hybrid parse, second opinion) | 1.00 | 1.00 | 0.926 | 0 | 4.8 | $0.0007 | 1.4 / 2.5 s |
+| System | P@5 | R@5 | nDCG@5 | Violations | LLM calls / run | Tokens / run | Cost / run | Median / P95 latency |
+|---|---|---|---|---|---|---|---|---|
+| Baseline: one BM25 search + keyword judge | 0.65 | 0.83 | 0.767 | 2 | 0 | 0 | $0 | 4.5 / 9.6 ms |
+| Improved: agent, rules policy | 1.00 | 1.00 | 0.926 | 0 | 0 | 0 | $0 | 15.9 / 27.4 ms |
+| Baseline: one search + LLM judges each candidate | 0.66 | 0.78 | 0.749 | 1 | 10 | 8,004 | $0.0016 | 3.8 / 3.9 s |
+| Improved: agent, LLM policy (hybrid parse, second opinion) | 1.00 | 1.00 | 0.926 | 0 | 4.8 | 3,062 | $0.0007 | 1.4 / 2.5 s |
+
+Cost vs quality, the stretch goal: with an LLM in the loop, the improved agent costs 59% less per run than the LLM-judge baseline and uses 62% fewer tokens, while quality goes up (nDCG 0.749 to 0.926, violations 1 to 0). The rules policy gets the same quality for $0. Latency was measured on an M-series Mac, one process, local tools; the live rows include the network round trips to Groq.
 
 The live rows are from the final code (`eval/results.json`). An earlier live run, before my last round of fixes, gave the LLM judge 0.607 nDCG and 2 violations, so treat single live runs as noisy. Evidence accuracy (per requirement, per candidate) on the same 277 held-out pairs: keyword 0.924, scorer 1.000, LLM judge 0.866. Requirement extraction: rules 1.00 / 1.00, LLM alone 0.64 / 0.81, hybrid 1.00 / 1.00.
 
@@ -151,7 +153,12 @@ After that I went looking for bugs on purpose. I fuzzed the API with malformed a
 | Store | SQLite connections were never closed | closed after every operation |
 | Eval | an offline eval run wiped the live LLM results | offline runs keep the live sections |
 
-## 8. Limits of the synthetic data
+## 8. The data and its limits
+
+**How I made it.** `data/generate.py` writes all 260 profiles and the 5 briefs from seeded Python templates (seed 7), with no LLM. About 70 profiles come from hand-written specs, so each brief has strong, near-miss and tricky candidates; the rest are random. The as-of date is 2026-12. The messy cases are planted on purpose: 11 profiles with contradictory or broken dates, missing fields (4 without skills, 4 without a title, 3 without a city, 2 without a summary, 2 without years, 1 without jobs), 3 prompt injections, city spellings like Bangalore and BLR, skill spellings like J2EE and core Java, stale experience that ended over six years ago, skills claimed only in the skills list, vague titles like Member of Technical Staff and Engineer II, descriptions that mention a skill but say someone else used it, and adjacent skills like Pulsar and RabbitMQ instead of Kafka. The 40 paraphrase sentences in `data/paraphrase_cases.json` I wrote by hand.
+
+**Unseen inputs.** `make run BRIEFS=your_briefs.json PROFILES=your_profiles.json` runs any files in the same format through the API, with no scripted recruiter: it saves the clarifying questions, the shortlist with evidence, the scenario comparison and the trace for each brief. I checked it on 120 shuffled profiles with new ids and fields deleted at random, plus hand-written ones (an injection, an empty profile, unfamiliar wording) and the example brief from the assignment, which returned 5 qualified candidates. A test runs the same path.
+
 
 - I generated the profiles and labels from the same templates, so the 1.000 evidence accuracy mostly shows that the scorer learned my generator. The paraphrase set (0.60 for code alone, 0.95 with the second opinion) is closer to what real profiles would get, and it's only 20 test sentences.
 - The labels are my rubric (`data/RUBRIC.md`) applied by a script to the generator's hidden record. They are not independent human judgments. With more time I would have two people label a sample and measure agreement.

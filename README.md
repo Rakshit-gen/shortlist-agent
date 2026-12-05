@@ -8,11 +8,12 @@ I built this for the 72-hour take-home. The design notes, numbers and failure an
 
 ```bash
 make setup        # venv + pinned deps (Python 3.12; uses uv if you have it)
-make test         # 95 tests, about 5 seconds, no network
+make test         # 96 tests, about 5 seconds, no network
 make demo         # runs all 5 briefs through the HTTP API, writes outputs/
 make eval         # baseline vs improved, 20 runs per brief, writes eval/results.json
 make serve        # API on :8000
 make mcp-demo     # an independent MCP client talking to the tool server
+make run BRIEFS=your_briefs.json PROFILES=your_profiles.json   # your own inputs, same format
 ```
 
 No model is needed for any of that. With `policy: llm`, the LLM picks search actions and gives a second opinion on evidence the scorer can't read. That second opinion can only upgrade unknown to met, and only with a quote that code finds in the profile. The LLM parts only switch on when `LLM_ENABLED=1` is set along with an OpenAI-compatible endpoint (see `.env.example`). I used Groq with `openai/gpt-oss-20b`.
@@ -81,9 +82,9 @@ The 1.000 is real, but it is a synthetic-data number. The paraphrase set is the 
 agent/     brief parsing, evidence checks, the agent loop, MCP server, API, store
 data/      generator, 260 profiles, 5 briefs, rubric, labels (30 per brief)
 eval/      baseline vs improved, paraphrase stress test, results
-scripts/   run_briefs.py (outputs for all briefs), mcp_client_demo.py
+scripts/   run_briefs.py (outputs for all briefs), run_unseen.py (any briefs/profiles), mcp_client_demo.py
 outputs/   shortlists, traces and the failure-recovery run
-tests/     95 tests
+tests/     96 tests
 ```
 
 ## Status
