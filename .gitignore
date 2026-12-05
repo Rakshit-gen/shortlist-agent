@@ -6,3 +6,4 @@ __pycache__/
 .pytest_cache/
 *.db-wal
 *.db-shm
+outputs/unseen/

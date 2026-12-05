@@ -20,3 +20,6 @@ mcp-demo:
 	$(PY) scripts/mcp_client_demo.py
 
 .PHONY: setup test eval demo serve mcp-demo
+
+run:  # make run BRIEFS=path/to/briefs.json [PROFILES=path/to/profiles.json]
+	$(PY) scripts/run_unseen.py --briefs $(BRIEFS) $(if $(PROFILES),--profiles $(PROFILES))
