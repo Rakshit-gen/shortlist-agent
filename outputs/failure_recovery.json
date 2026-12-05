@@ -1,0 +1,366 @@
+{
+ "what_was_injected": [
+  "first search times out",
+  "profile p071 cannot be read",
+  "model returns malformed JSON for the brief parse",
+  "model proposes an action that does not exist"
+ ],
+ "parser_used": "rules",
+ "status": "awaiting_approval",
+ "errors": [
+  {
+   "step": 2,
+   "tool": "read_profile",
+   "profile_id": "p071",
+   "error": "profile store unavailable"
+  }
+ ],
+ "qualified": [],
+ "provisional": [
+  "p029",
+  "p043",
+  "p035",
+  "p157"
+ ],
+ "trace_excerpt": [
+  {
+   "seq": 0,
+   "ts": 1796457588.924,
+   "step": 0,
+   "type": "llm_call",
+   "name": "parse_brief",
+   "input": null,
+   "output": "{not json",
+   "ms": null,
+   "tokens_in": 100,
+   "tokens_out": 20
+  },
+  {
+   "seq": 1,
+   "ts": 1796457588.924,
+   "step": 0,
+   "type": "decision",
+   "name": "parse_brief",
+   "input": null,
+   "output": {
+    "parser": "rules",
+    "requirements": [
+     "must:skill:firmware",
+     "must:skill:rust",
+     "must:skill:iso26262",
+     "must:location",
+     "must:years"
+    ],
+    "questions": []
+   },
+   "ms": 0.66
+  },
+  {
+   "seq": 2,
+   "ts": 1796457588.924,
+   "step": 1,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "first search: must-have skills, city filter on",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 3,
+   "ts": 1796457588.924,
+   "step": 1,
+   "type": "tool_error",
+   "name": "search_profiles",
+   "input": {
+    "query": "firmware rust iso26262 embedded software",
+    "cities": [
+     "pune"
+    ],
+    "limit": 25
+   },
+   "output": "TimeoutError: search backend timed out",
+   "ms": 0.01,
+   "attempt": 1
+  },
+  {
+   "seq": 5,
+   "ts": 1796457588.924,
+   "step": 2,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "18 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 9,
+   "ts": 1796457588.925,
+   "step": 2,
+   "type": "tool_error",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p071"
+   },
+   "output": "ConnectionError: profile store unavailable",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 10,
+   "ts": 1796457588.926,
+   "step": 2,
+   "type": "tool_error",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p071"
+   },
+   "output": "ConnectionError: profile store unavailable",
+   "ms": 0.0,
+   "attempt": 2
+  },
+  {
+   "seq": 20,
+   "ts": 1796457588.928,
+   "step": 3,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "6 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 28,
+   "ts": 1796457588.929,
+   "step": 3,
+   "type": "llm_call",
+   "name": "choose_action",
+   "input": null,
+   "output": "still not json",
+   "ms": null,
+   "tokens_in": 100,
+   "tokens_out": 20
+  },
+  {
+   "seq": 29,
+   "ts": 1796457588.929,
+   "step": 3,
+   "type": "policy_fallback",
+   "name": "choose_action",
+   "input": null,
+   "output": "invalid LLM action None; using rules",
+   "ms": null
+  },
+  {
+   "seq": 30,
+   "ts": 1796457588.929,
+   "step": 4,
+   "type": "decision",
+   "name": "expand_synonyms",
+   "input": null,
+   "output": "only 0 qualified; try other names for the skills",
+   "ms": null,
+   "policy": "rules_fallback"
+  },
+  {
+   "seq": 31,
+   "ts": 1796457588.929,
+   "step": 5,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 33,
+   "ts": 1796457588.93,
+   "step": 5,
+   "type": "llm_call",
+   "name": "choose_action",
+   "input": null,
+   "output": "nope",
+   "ms": null,
+   "tokens_in": 100,
+   "tokens_out": 20
+  },
+  {
+   "seq": 34,
+   "ts": 1796457588.93,
+   "step": 5,
+   "type": "policy_fallback",
+   "name": "choose_action",
+   "input": null,
+   "output": "invalid LLM action None; using rules",
+   "ms": null
+  },
+  {
+   "seq": 35,
+   "ts": 1796457588.93,
+   "step": 6,
+   "type": "decision",
+   "name": "drop_city_filter",
+   "input": null,
+   "output": "only 0 qualified; city filter may hide profiles with missing or variant city",
+   "ms": null,
+   "policy": "rules_fallback"
+  },
+  {
+   "seq": 36,
+   "ts": 1796457588.93,
+   "step": 6,
+   "type": "llm_call",
+   "name": "choose_action",
+   "input": null,
+   "output": "{'action': 'drop_all_filters'}",
+   "ms": null,
+   "tokens_in": 100,
+   "tokens_out": 20
+  },
+  {
+   "seq": 37,
+   "ts": 1796457588.93,
+   "step": 6,
+   "type": "policy_fallback",
+   "name": "choose_action",
+   "input": null,
+   "output": "invalid LLM action 'drop_all_filters'; using rules",
+   "ms": null
+  },
+  {
+   "seq": 38,
+   "ts": 1796457588.93,
+   "step": 7,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules_fallback"
+  },
+  {
+   "seq": 40,
+   "ts": 1796457588.93,
+   "step": 8,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "15 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 54,
+   "ts": 1796457588.935,
+   "step": 9,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "3 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 59,
+   "ts": 1796457588.935,
+   "step": 9,
+   "type": "llm_call",
+   "name": "choose_action",
+   "input": null,
+   "output": "{'action': 'drop_all_filters'}",
+   "ms": null,
+   "tokens_in": 100,
+   "tokens_out": 20
+  },
+  {
+   "seq": 60,
+   "ts": 1796457588.935,
+   "step": 9,
+   "type": "policy_fallback",
+   "name": "choose_action",
+   "input": null,
+   "output": "invalid LLM action 'drop_all_filters'; using rules",
+   "ms": null
+  },
+  {
+   "seq": 61,
+   "ts": 1796457588.935,
+   "step": 10,
+   "type": "decision",
+   "name": "expand_adjacent",
+   "input": null,
+   "output": "only 0 qualified; look for adjacent skills to report as transferable",
+   "ms": null,
+   "policy": "rules_fallback"
+  },
+  {
+   "seq": 62,
+   "ts": 1796457588.935,
+   "step": 10,
+   "type": "llm_call",
+   "name": "choose_action",
+   "input": null,
+   "output": "{'action': 'drop_all_filters'}",
+   "ms": null,
+   "tokens_in": 100,
+   "tokens_out": 20
+  },
+  {
+   "seq": 63,
+   "ts": 1796457588.935,
+   "step": 10,
+   "type": "policy_fallback",
+   "name": "choose_action",
+   "input": null,
+   "output": "invalid LLM action 'drop_all_filters'; using rules",
+   "ms": null
+  },
+  {
+   "seq": 64,
+   "ts": 1796457588.935,
+   "step": 11,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules_fallback"
+  },
+  {
+   "seq": 66,
+   "ts": 1796457588.936,
+   "step": 11,
+   "type": "llm_call",
+   "name": "choose_action",
+   "input": null,
+   "output": "{'action': 'drop_all_filters'}",
+   "ms": null,
+   "tokens_in": 100,
+   "tokens_out": 20
+  },
+  {
+   "seq": 67,
+   "ts": 1796457588.936,
+   "step": 11,
+   "type": "policy_fallback",
+   "name": "choose_action",
+   "input": null,
+   "output": "invalid LLM action 'drop_all_filters'; using rules",
+   "ms": null
+  },
+  {
+   "seq": 68,
+   "ts": 1796457588.936,
+   "step": 12,
+   "type": "decision",
+   "name": "stop",
+   "input": null,
+   "output": "search space exhausted with 0 qualified",
+   "ms": null,
+   "policy": "rules_fallback"
+  }
+ ]
+}

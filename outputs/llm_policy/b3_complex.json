@@ -1,0 +1,2008 @@
+{
+ "brief_id": "b3_complex",
+ "steps": [
+  {
+   "action": "start",
+   "status": "awaiting_approval",
+   "questions": [],
+   "requirements": [
+    {
+     "kind": "skill",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "production_ml"
+     ],
+     "id": "skill:production_ml"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "python"
+     ],
+     "id": "skill:python"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "aws",
+      "gcp"
+     ],
+     "id": "skill:aws|gcp"
+    },
+    {
+     "kind": "skill",
+     "strength": "prefer",
+     "source": "brief",
+     "any_of": [
+      "recommender"
+     ],
+     "id": "skill:recommender"
+    },
+    {
+     "kind": "location",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "hyderabad",
+      "remote"
+     ],
+     "id": "location"
+    },
+    {
+     "kind": "years",
+     "strength": "must",
+     "source": "brief",
+     "min": 8.0,
+     "id": "years"
+    },
+    {
+     "kind": "leadership",
+     "strength": "must",
+     "source": "brief",
+     "min": 3,
+     "id": "leadership"
+    },
+    {
+     "kind": "exclusion",
+     "strength": "must",
+     "source": "brief",
+     "value": "research_only",
+     "id": "exclusion:research_only"
+    }
+   ],
+   "inferred": [],
+   "unknowns": []
+  },
+  {
+   "action": "first_results",
+   "result": {
+    "qualified": [
+     {
+      "rank": 1,
+      "profile_id": "p131",
+      "name": "Priya Joshi",
+      "title": "ML Engineer",
+      "city": "Hyderabad",
+      "score": 1.3826,
+      "uncertainty": 0.003,
+      "must_haves": {
+       "skill:production_ml": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "ML Engineer at Briostack (2025-05 to present)",
+          "quote": "Shipped a fraud scoring model to production serving 2M users.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.997
+       },
+       "skill:python": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "ML Engineer at Briostack (2025-05 to present)",
+          "quote": "Designed and built Python services handling 21k requests per second.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "Senior ML Engineer at Lumosoft (2017-12 to 2023-03)",
+          "quote": "Designed and built Python services handling 29k requests per second.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "skill:aws|gcp": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "ML Engineer at Briostack (2025-05 to present)",
+          "quote": "Implemented and tuned Amazon Web Services components running in production.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[2].description",
+          "job": "ML Engineer at Briostack (2025-05 to present)",
+          "quote": "Implemented and tuned GCP components running in production.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Hyderabad"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "9.3"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2017-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "leadership": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "quote": "Led a team of 5 engineers and ran hiring for the group."
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "exclusion:research_only": {
+        "status": "met",
+        "evidence": [],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "skill:recommender": "met"
+      },
+      "rationale": "Production_ml: Shipped a fraud scoring model to production serving 2M users. Python: Designed and built Python services handling 21k requests per second. Aws or gcp: Implemented and tuned Amazon Web Services components running in production. Location: Hyderabad. Years: 9.3. Leadership: Led a team of 5 engineers and ran hiring for the group. Research_only: met. Preferences met: recommender. Uncertainty low.",
+      "flags": [],
+      "to_verify": []
+     },
+     {
+      "rank": 2,
+      "profile_id": "p056",
+      "name": "Rahul Singh",
+      "title": "ML Engineer",
+      "city": "Hyderabad",
+      "score": 1.3491,
+      "uncertainty": 0.002,
+      "must_haves": {
+       "skill:production_ml": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[3].description",
+          "job": "ML Engineer at Orbitrix (2023-02 to present)",
+          "quote": "Built the model serving layer and moved 28 ML models into production.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "skill:python": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[3].description",
+          "job": "ML Engineer at Orbitrix (2023-02 to present)",
+          "quote": "Wrote and maintained core Python modules used by 14 teams.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "ML Engineer at Taratech (2021-09 to 2021-11)",
+          "quote": "Owned the Python stack end to end, including on-call and capacity planning.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "skill:aws|gcp": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[3].description",
+          "job": "ML Engineer at Orbitrix (2023-02 to present)",
+          "quote": "Implemented and tuned GCP components running in production.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Hyderabad"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "12.2"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2014-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "leadership": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[3].description",
+          "quote": "Led a team of 6 engineers and ran hiring for the group."
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "exclusion:research_only": {
+        "status": "met",
+        "evidence": [],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "skill:recommender": "met"
+      },
+      "rationale": "Production_ml: Built the model serving layer and moved 28 ML models into production. Python: Wrote and maintained core Python modules used by 14 teams. Aws or gcp: Implemented and tuned GCP components running in production. Location: Hyderabad. Years: 12.2. Leadership: Led a team of 6 engineers and ran hiring for the group. Research_only: met. Preferences met: recommender. Uncertainty low.",
+      "flags": [],
+      "to_verify": []
+     },
+     {
+      "rank": 3,
+      "profile_id": "p173",
+      "name": "Grace Hegde",
+      "title": "Staff Engineer",
+      "city": "Remote (India)",
+      "score": 1.0828,
+      "uncertainty": 0.002,
+      "must_haves": {
+       "skill:production_ml": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[3].description",
+          "job": "Staff Engineer at Nimbutech (2026-05 to present)",
+          "quote": "Shipped a fraud scoring model to production serving 8M users.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[2].description",
+          "job": "Staff Engineer at Nimbutech (2021-11 to 2026-04)",
+          "quote": "Built the model serving layer and moved 5 ML models into production.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "skill:python": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[3].description",
+          "job": "Staff Engineer at Nimbutech (2026-05 to present)",
+          "quote": "Owned the Python (pandas) stack end to end, including on-call and capacity planning.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "Staff Engineer at Tarabyte (2018-09 to 2021-10)",
+          "quote": "Led the migration of the order pipeline to Python (pandas).",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "skill:aws|gcp": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[3].description",
+          "job": "Staff Engineer at Nimbutech (2026-05 to present)",
+          "quote": "Wrote and maintained core Google Cloud modules used by 35 teams.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[2].description",
+          "job": "Staff Engineer at Nimbutech (2021-11 to 2026-04)",
+          "quote": "Implemented and tuned GCP components running in production.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Remote (India)"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "9.8"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2016-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "leadership": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[3].description",
+          "quote": "Led a team of 4 engineers and ran hiring for the group."
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "exclusion:research_only": {
+        "status": "met",
+        "evidence": [],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "skill:recommender": "not_met"
+      },
+      "rationale": "Production_ml: Shipped a fraud scoring model to production serving 8M users. Python: Owned the Python (pandas) stack end to end, including on-call and capacity planning. Aws or gcp: Wrote and maintained core Google Cloud modules used by 35 teams. Location: Remote (India). Years: 9.8. Leadership: Led a team of 4 engineers and ran hiring for the group. Research_only: met. Uncertainty low.",
+      "flags": [],
+      "to_verify": []
+     },
+     {
+      "rank": 4,
+      "profile_id": "p163",
+      "name": "Manoj Gupta",
+      "title": "Senior ML Engineer",
+      "city": "Hyderabad",
+      "score": 1.082,
+      "uncertainty": 0.006,
+      "must_haves": {
+       "skill:production_ml": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior ML Engineer at Orbilabs (2023-05 to present)",
+          "quote": "Shipped a fraud scoring model to production serving 36M users.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "ML Engineer at Sarvbyte (2018-06 to 2022-03)",
+          "quote": "Built the model serving layer and moved 10 ML models into production.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "skill:python": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior ML Engineer at Orbilabs (2023-05 to present)",
+          "quote": "Implemented and tuned Python (pandas) components running in production.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "ML Engineer at Nimbuware (2022-04 to 2023-04)",
+          "quote": "Wrote and maintained core Python modules used by 36 teams.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "skill:aws|gcp": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior ML Engineer at Orbilabs (2023-05 to present)",
+          "quote": "Designed and built Amazon Web Services services handling 6k requests per second.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[2].description",
+          "job": "Senior ML Engineer at Orbilabs (2023-05 to present)",
+          "quote": "Assisted senior engineers with small GCP tasks.",
+          "depth": "weak"
+         }
+        ],
+        "note": null,
+        "p_met": 0.994
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Hyderabad"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "8.8"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2018-06"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "leadership": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "quote": "Led a team of 3 engineers and ran hiring for the group."
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "exclusion:research_only": {
+        "status": "met",
+        "evidence": [],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "skill:recommender": "unknown"
+      },
+      "rationale": "Production_ml: Shipped a fraud scoring model to production serving 36M users. Python: Implemented and tuned Python (pandas) components running in production. Aws or gcp: Designed and built Amazon Web Services services handling 6k requests per second. Location: Hyderabad. Years: 8.8. Leadership: Led a team of 3 engineers and ran hiring for the group. Research_only: met. Uncertainty low.",
+      "flags": [],
+      "to_verify": []
+     }
+    ],
+    "provisional": [
+     {
+      "rank": null,
+      "profile_id": "p246",
+      "name": "Deepa Reddy",
+      "title": "Engineering Manager, ML",
+      "city": "Hyderabad",
+      "score": 0.9944,
+      "uncertainty": 0.5,
+      "must_haves": {
+       "skill:production_ml": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Engineering Manager, ML at Zenstack (2026-08 to present)",
+          "quote": "Shipped a fraud scoring model to production serving 28M users.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.997
+       },
+       "skill:python": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Engineering Manager, ML at Zenstack (2026-08 to present)",
+          "quote": "Implemented and tuned Python components running in production.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "ML Engineer at Lumotech (2019-04 to 2026-07)",
+          "quote": "Designed and built Python (pandas) services handling 22k requests per second.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "skill:aws|gcp": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Engineering Manager, ML at Zenstack (2026-08 to present)",
+          "quote": "Led the migration of the order pipeline to GCP.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "Senior ML Engineer at Lumoworks (2017-12 to 2019-03)",
+          "quote": "Designed and built GCP services handling 3k requests per second.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Hyderabad"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "8.6"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2017-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "leadership": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "jobs[2].title",
+          "quote": "Engineering Manager, ML"
+         }
+        ],
+        "note": "lead title but no team size",
+        "p_met": 0.5
+       },
+       "exclusion:research_only": {
+        "status": "met",
+        "evidence": [],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "skill:recommender": "not_met"
+      },
+      "rationale": "Production_ml: Shipped a fraud scoring model to production serving 28M users. Python: Implemented and tuned Python components running in production. Aws or gcp: Led the migration of the order pipeline to GCP. Location: Hyderabad. Years: 8.6. Leadership: unknown (lead title but no team size). Research_only: met. Uncertainty high.",
+      "flags": [],
+      "to_verify": [
+       "leadership: lead title but no team size"
+      ]
+     },
+     {
+      "rank": null,
+      "profile_id": "p134",
+      "name": "Priya Hegde",
+      "title": "Senior ML Engineer",
+      "city": "Hyderabad",
+      "score": 0.9069,
+      "uncertainty": 0.999,
+      "must_haves": {
+       "skill:production_ml": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "skills",
+          "quote": "production ML"
+         }
+        ],
+        "note": null,
+        "p_met": 0.001
+       },
+       "skill:python": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior ML Engineer at Kovasoft (2023-10 to present)",
+          "quote": "Wrote and maintained core Python (pandas) modules used by 6 teams.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "Machine Learning Engineer at Orbiify (2020-10 to 2023-09)",
+          "quote": "Led the migration of the order pipeline to Python (pandas).",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "skill:aws|gcp": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior ML Engineer at Kovasoft (2023-10 to present)",
+          "quote": "Designed and built Amazon Web Services services handling 36k requests per second.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Hyderabad"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "8.6"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2017-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "leadership": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "quote": "Led a team of 4 engineers and ran hiring for the group."
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "exclusion:research_only": {
+        "status": "met",
+        "evidence": [],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "skill:recommender": "not_met"
+      },
+      "rationale": "Production_ml: unknown. Python: Wrote and maintained core Python (pandas) modules used by 6 teams. Aws or gcp: Designed and built Amazon Web Services services handling 36k requests per second. Location: Hyderabad. Years: 8.6. Leadership: Led a team of 4 engineers and ran hiring for the group. Research_only: met. Uncertainty high.",
+      "flags": [],
+      "to_verify": [
+       "skill:production_ml: no clear evidence"
+      ]
+     },
+     {
+      "rank": null,
+      "profile_id": "p152",
+      "name": "Pooja Singh",
+      "title": "Staff Engineer",
+      "city": "Hyderabad",
+      "score": 0.89,
+      "uncertainty": 0.999,
+      "must_haves": {
+       "skill:production_ml": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Staff Engineer at Zenify (2022-03 to present)",
+          "quote": "Shipped a fraud scoring model to production serving 37M users.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "skill:python": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Staff Engineer at Zenify (2022-03 to present)",
+          "quote": "Owned the Python (pandas) stack end to end, including on-call and capacity planning.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "skill:aws|gcp": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Staff Engineer at Zenify (2022-03 to present)",
+          "quote": "Assisted senior engineers with small Amazon Web Services tasks.",
+          "depth": "weak"
+         }
+        ],
+        "note": null,
+        "p_met": 0.001
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Hyderabad"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "8.9"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2017-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "leadership": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "quote": "Led a team of 4 engineers and ran hiring for the group."
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "exclusion:research_only": {
+        "status": "met",
+        "evidence": [],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "skill:recommender": "not_met"
+      },
+      "rationale": "Production_ml: Shipped a fraud scoring model to production serving 37M users. Python: Owned the Python (pandas) stack end to end, including on-call and capacity planning. Aws or gcp: unknown. Location: Hyderabad. Years: 8.9. Leadership: Led a team of 4 engineers and ran hiring for the group. Research_only: met. Uncertainty high.",
+      "flags": [],
+      "to_verify": [
+       "skill:aws|gcp: no clear evidence"
+      ]
+     }
+    ],
+    "excluded": {
+     "count": 31,
+     "by_failed_must_have": {
+      "leadership": 27,
+      "location": 13,
+      "years": 11,
+      "skill:production_ml": 16,
+      "skill:aws|gcp": 7,
+      "exclusion:research_only": 2,
+      "skill:python": 4
+     },
+     "near_misses": [
+      {
+       "profile_id": "p129",
+       "failed": [
+        "leadership"
+       ]
+      },
+      {
+       "profile_id": "p189",
+       "failed": [
+        "location"
+       ]
+      },
+      {
+       "profile_id": "p014",
+       "failed": [
+        "years"
+       ]
+      },
+      {
+       "profile_id": "p080",
+       "failed": [
+        "leadership"
+       ]
+      },
+      {
+       "profile_id": "p248",
+       "failed": [
+        "leadership"
+       ]
+      }
+     ]
+    },
+    "transferable": [],
+    "rejected_by_recruiter": [],
+    "counts": {
+     "qualified": 4,
+     "provisional": 3,
+     "excluded": 31
+    },
+    "stop_reason": "Target reached",
+    "must_haves": [
+     "skill:production_ml",
+     "skill:python",
+     "skill:aws|gcp",
+     "location",
+     "years",
+     "leadership",
+     "exclusion:research_only"
+    ]
+   },
+   "adaptation": {
+    "id": "run_26e6a1f04d0f",
+    "status": "awaiting_approval",
+    "spec": {
+     "role": "Staff ML engineer",
+     "requirements": [
+      {
+       "kind": "skill",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "production_ml"
+       ],
+       "id": "skill:production_ml"
+      },
+      {
+       "kind": "skill",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "python"
+       ],
+       "id": "skill:python"
+      },
+      {
+       "kind": "skill",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "aws",
+        "gcp"
+       ],
+       "id": "skill:aws|gcp"
+      },
+      {
+       "kind": "skill",
+       "strength": "prefer",
+       "source": "brief",
+       "any_of": [
+        "recommender"
+       ],
+       "id": "skill:recommender"
+      },
+      {
+       "kind": "location",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "hyderabad",
+        "remote"
+       ],
+       "id": "location"
+      },
+      {
+       "kind": "years",
+       "strength": "must",
+       "source": "brief",
+       "min": 8.0,
+       "id": "years"
+      },
+      {
+       "kind": "leadership",
+       "strength": "must",
+       "source": "brief",
+       "min": 3,
+       "id": "leadership"
+      },
+      {
+       "kind": "exclusion",
+       "strength": "must",
+       "source": "brief",
+       "value": "research_only",
+       "id": "exclusion:research_only"
+      }
+     ],
+     "inferred": [],
+     "unknowns": [],
+     "questions": [],
+     "notes": [],
+     "parser": "hybrid",
+     "unmapped": []
+    },
+    "pending_changes": [],
+    "strategy_changes": [
+     {
+      "step": 5,
+      "change": "drop_city_filter",
+      "reason": "Expand search to find more qualified candidates",
+      "observed": {
+       "qualified": 4,
+       "provisional": 3,
+       "excluded": 18,
+       "last_search_new": 25
+      }
+     },
+     {
+      "step": 9,
+      "change": "expand_synonyms",
+      "reason": "Add synonyms to capture more qualified candidates",
+      "observed": {
+       "qualified": 4,
+       "provisional": 3,
+       "excluded": 29,
+       "last_search_new": 0
+      }
+     },
+     {
+      "step": 13,
+      "change": "expand_adjacent",
+      "reason": "only 4 qualified; look for adjacent skills to report as transferable",
+      "observed": {
+       "qualified": 4,
+       "provisional": 3,
+       "excluded": 31,
+       "last_search_new": 0
+      }
+     }
+    ],
+    "searches": [
+     {
+      "query": "production ml python aws gcp ml",
+      "cities": [
+       "hyderabad",
+       "remote"
+      ],
+      "n_results": 25,
+      "n_new": 25
+     },
+     {
+      "query": "production ml python aws gcp ml",
+      "cities": null,
+      "n_results": 25,
+      "n_new": 11
+     },
+     {
+      "query": "production ml python aws gcp ml recommender recommendation collaborative filtering",
+      "cities": null,
+      "n_results": 25,
+      "n_new": 0
+     },
+     {
+      "query": "production ml model serving ml in production python pandas django flask fastapi aws amazon web services ec2 s3 sagemaker gcp google cloud vertex ai ml recommender recommendation collaborative filtering",
+      "cities": null,
+      "n_results": 25,
+      "n_new": 2
+     },
+     {
+      "query": "production ml model serving ml in production python pandas django flask fastapi aws amazon web services ec2 s3 sagemaker gcp google cloud vertex ai ml recommender recommendation collaborative filtering deep learning scikit-learn",
+      "cities": null,
+      "n_results": 25,
+      "n_new": 0
+     },
+     {
+      "query": "production ml model serving ml in production machine learning python pandas django flask fastapi aws amazon web services ec2 s3 sagemaker gcp azure google cloud vertex ai ml recommender recommendation collaborative filtering deep learning scikit-learn leadership",
+      "cities": null,
+      "n_results": 25,
+      "n_new": 0
+     }
+    ],
+    "stop_reason": "Target reached",
+    "usage": {
+     "steps": 15,
+     "llm_calls": 9,
+     "tokens_in": 4649,
+     "tokens_out": 1405,
+     "cost_usd": 0.001297,
+     "tool_calls": 44,
+     "ms": 2723.95
+    },
+    "errors": []
+   }
+  },
+  {
+   "action": "feedback",
+   "input": [
+    {
+     "type": "boost_preference",
+     "requirement_id": "skill:recommender",
+     "weight": 2.0
+    }
+   ],
+   "diff": {
+    "before": [
+     "p131",
+     "p056",
+     "p173",
+     "p163"
+    ],
+    "after": [
+     "p131",
+     "p056",
+     "p173",
+     "p163"
+    ],
+    "removed": [],
+    "added": [],
+    "ops": [
+     {
+      "type": "boost_preference",
+      "requirement_id": "skill:recommender",
+      "weight": 2.0
+     }
+    ],
+    "needs_approval": []
+   },
+   "status": "awaiting_approval"
+  },
+  {
+   "action": "approve_shortlist",
+   "status": "approved",
+   "saved": "outputs/shortlists/run_26e6a1f04d0f.json"
+  }
+ ],
+ "final": {
+  "status": "approved",
+  "result": {
+   "qualified": [
+    {
+     "rank": 1,
+     "profile_id": "p131",
+     "name": "Priya Joshi",
+     "title": "ML Engineer",
+     "city": "Hyderabad",
+     "score": 1.6826,
+     "uncertainty": 0.003,
+     "must_haves": {
+      "skill:production_ml": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "ML Engineer at Briostack (2025-05 to present)",
+         "quote": "Shipped a fraud scoring model to production serving 2M users.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.997
+      },
+      "skill:python": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "ML Engineer at Briostack (2025-05 to present)",
+         "quote": "Designed and built Python services handling 21k requests per second.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[0].description",
+         "job": "Senior ML Engineer at Lumosoft (2017-12 to 2023-03)",
+         "quote": "Designed and built Python services handling 29k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "skill:aws|gcp": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "ML Engineer at Briostack (2025-05 to present)",
+         "quote": "Implemented and tuned Amazon Web Services components running in production.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[2].description",
+         "job": "ML Engineer at Briostack (2025-05 to present)",
+         "quote": "Implemented and tuned GCP components running in production.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Hyderabad"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "9.3"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2017-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "leadership": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "quote": "Led a team of 5 engineers and ran hiring for the group."
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "exclusion:research_only": {
+       "status": "met",
+       "evidence": [],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "skill:recommender": "met"
+     },
+     "rationale": "Production_ml: Shipped a fraud scoring model to production serving 2M users. Python: Designed and built Python services handling 21k requests per second. Aws or gcp: Implemented and tuned Amazon Web Services components running in production. Location: Hyderabad. Years: 9.3. Leadership: Led a team of 5 engineers and ran hiring for the group. Research_only: met. Preferences met: recommender. Uncertainty low.",
+     "flags": [],
+     "to_verify": []
+    },
+    {
+     "rank": 2,
+     "profile_id": "p056",
+     "name": "Rahul Singh",
+     "title": "ML Engineer",
+     "city": "Hyderabad",
+     "score": 1.6491,
+     "uncertainty": 0.002,
+     "must_haves": {
+      "skill:production_ml": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[3].description",
+         "job": "ML Engineer at Orbitrix (2023-02 to present)",
+         "quote": "Built the model serving layer and moved 28 ML models into production.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:python": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[3].description",
+         "job": "ML Engineer at Orbitrix (2023-02 to present)",
+         "quote": "Wrote and maintained core Python modules used by 14 teams.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "ML Engineer at Taratech (2021-09 to 2021-11)",
+         "quote": "Owned the Python stack end to end, including on-call and capacity planning.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:aws|gcp": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[3].description",
+         "job": "ML Engineer at Orbitrix (2023-02 to present)",
+         "quote": "Implemented and tuned GCP components running in production.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Hyderabad"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "12.2"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2014-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "leadership": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[3].description",
+         "quote": "Led a team of 6 engineers and ran hiring for the group."
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "exclusion:research_only": {
+       "status": "met",
+       "evidence": [],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "skill:recommender": "met"
+     },
+     "rationale": "Production_ml: Built the model serving layer and moved 28 ML models into production. Python: Wrote and maintained core Python modules used by 14 teams. Aws or gcp: Implemented and tuned GCP components running in production. Location: Hyderabad. Years: 12.2. Leadership: Led a team of 6 engineers and ran hiring for the group. Research_only: met. Preferences met: recommender. Uncertainty low.",
+     "flags": [],
+     "to_verify": []
+    },
+    {
+     "rank": 3,
+     "profile_id": "p173",
+     "name": "Grace Hegde",
+     "title": "Staff Engineer",
+     "city": "Remote (India)",
+     "score": 1.0828,
+     "uncertainty": 0.002,
+     "must_haves": {
+      "skill:production_ml": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[3].description",
+         "job": "Staff Engineer at Nimbutech (2026-05 to present)",
+         "quote": "Shipped a fraud scoring model to production serving 8M users.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[2].description",
+         "job": "Staff Engineer at Nimbutech (2021-11 to 2026-04)",
+         "quote": "Built the model serving layer and moved 5 ML models into production.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "skill:python": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[3].description",
+         "job": "Staff Engineer at Nimbutech (2026-05 to present)",
+         "quote": "Owned the Python (pandas) stack end to end, including on-call and capacity planning.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "Staff Engineer at Tarabyte (2018-09 to 2021-10)",
+         "quote": "Led the migration of the order pipeline to Python (pandas).",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:aws|gcp": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[3].description",
+         "job": "Staff Engineer at Nimbutech (2026-05 to present)",
+         "quote": "Wrote and maintained core Google Cloud modules used by 35 teams.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[2].description",
+         "job": "Staff Engineer at Nimbutech (2021-11 to 2026-04)",
+         "quote": "Implemented and tuned GCP components running in production.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Remote (India)"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "9.8"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2016-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "leadership": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[3].description",
+         "quote": "Led a team of 4 engineers and ran hiring for the group."
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "exclusion:research_only": {
+       "status": "met",
+       "evidence": [],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "skill:recommender": "not_met"
+     },
+     "rationale": "Production_ml: Shipped a fraud scoring model to production serving 8M users. Python: Owned the Python (pandas) stack end to end, including on-call and capacity planning. Aws or gcp: Wrote and maintained core Google Cloud modules used by 35 teams. Location: Remote (India). Years: 9.8. Leadership: Led a team of 4 engineers and ran hiring for the group. Research_only: met. Uncertainty low.",
+     "flags": [],
+     "to_verify": []
+    },
+    {
+     "rank": 4,
+     "profile_id": "p163",
+     "name": "Manoj Gupta",
+     "title": "Senior ML Engineer",
+     "city": "Hyderabad",
+     "score": 1.082,
+     "uncertainty": 0.006,
+     "must_haves": {
+      "skill:production_ml": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Senior ML Engineer at Orbilabs (2023-05 to present)",
+         "quote": "Shipped a fraud scoring model to production serving 36M users.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[0].description",
+         "job": "ML Engineer at Sarvbyte (2018-06 to 2022-03)",
+         "quote": "Built the model serving layer and moved 10 ML models into production.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "skill:python": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Senior ML Engineer at Orbilabs (2023-05 to present)",
+         "quote": "Implemented and tuned Python (pandas) components running in production.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "ML Engineer at Nimbuware (2022-04 to 2023-04)",
+         "quote": "Wrote and maintained core Python modules used by 36 teams.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:aws|gcp": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Senior ML Engineer at Orbilabs (2023-05 to present)",
+         "quote": "Designed and built Amazon Web Services services handling 6k requests per second.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[2].description",
+         "job": "Senior ML Engineer at Orbilabs (2023-05 to present)",
+         "quote": "Assisted senior engineers with small GCP tasks.",
+         "depth": "weak"
+        }
+       ],
+       "note": null,
+       "p_met": 0.994
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Hyderabad"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "8.8"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2018-06"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "leadership": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "quote": "Led a team of 3 engineers and ran hiring for the group."
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "exclusion:research_only": {
+       "status": "met",
+       "evidence": [],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "skill:recommender": "unknown"
+     },
+     "rationale": "Production_ml: Shipped a fraud scoring model to production serving 36M users. Python: Implemented and tuned Python (pandas) components running in production. Aws or gcp: Designed and built Amazon Web Services services handling 6k requests per second. Location: Hyderabad. Years: 8.8. Leadership: Led a team of 3 engineers and ran hiring for the group. Research_only: met. Uncertainty low.",
+     "flags": [],
+     "to_verify": []
+    }
+   ],
+   "provisional": [
+    {
+     "rank": null,
+     "profile_id": "p246",
+     "name": "Deepa Reddy",
+     "title": "Engineering Manager, ML",
+     "city": "Hyderabad",
+     "score": 0.9944,
+     "uncertainty": 0.5,
+     "must_haves": {
+      "skill:production_ml": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Engineering Manager, ML at Zenstack (2026-08 to present)",
+         "quote": "Shipped a fraud scoring model to production serving 28M users.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.997
+      },
+      "skill:python": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Engineering Manager, ML at Zenstack (2026-08 to present)",
+         "quote": "Implemented and tuned Python components running in production.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "ML Engineer at Lumotech (2019-04 to 2026-07)",
+         "quote": "Designed and built Python (pandas) services handling 22k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "skill:aws|gcp": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Engineering Manager, ML at Zenstack (2026-08 to present)",
+         "quote": "Led the migration of the order pipeline to GCP.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[0].description",
+         "job": "Senior ML Engineer at Lumoworks (2017-12 to 2019-03)",
+         "quote": "Designed and built GCP services handling 3k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Hyderabad"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "8.6"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2017-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "leadership": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "jobs[2].title",
+         "quote": "Engineering Manager, ML"
+        }
+       ],
+       "note": "lead title but no team size",
+       "p_met": 0.5
+      },
+      "exclusion:research_only": {
+       "status": "met",
+       "evidence": [],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "skill:recommender": "not_met"
+     },
+     "rationale": "Production_ml: Shipped a fraud scoring model to production serving 28M users. Python: Implemented and tuned Python components running in production. Aws or gcp: Led the migration of the order pipeline to GCP. Location: Hyderabad. Years: 8.6. Leadership: unknown (lead title but no team size). Research_only: met. Uncertainty high.",
+     "flags": [],
+     "to_verify": [
+      "leadership: lead title but no team size"
+     ]
+    },
+    {
+     "rank": null,
+     "profile_id": "p134",
+     "name": "Priya Hegde",
+     "title": "Senior ML Engineer",
+     "city": "Hyderabad",
+     "score": 0.9069,
+     "uncertainty": 0.999,
+     "must_haves": {
+      "skill:production_ml": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "skills",
+         "quote": "production ML"
+        }
+       ],
+       "note": null,
+       "p_met": 0.001
+      },
+      "skill:python": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Senior ML Engineer at Kovasoft (2023-10 to present)",
+         "quote": "Wrote and maintained core Python (pandas) modules used by 6 teams.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "Machine Learning Engineer at Orbiify (2020-10 to 2023-09)",
+         "quote": "Led the migration of the order pipeline to Python (pandas).",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "skill:aws|gcp": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Senior ML Engineer at Kovasoft (2023-10 to present)",
+         "quote": "Designed and built Amazon Web Services services handling 36k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Hyderabad"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "8.6"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2017-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "leadership": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "quote": "Led a team of 4 engineers and ran hiring for the group."
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "exclusion:research_only": {
+       "status": "met",
+       "evidence": [],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "skill:recommender": "not_met"
+     },
+     "rationale": "Production_ml: unknown. Python: Wrote and maintained core Python (pandas) modules used by 6 teams. Aws or gcp: Designed and built Amazon Web Services services handling 36k requests per second. Location: Hyderabad. Years: 8.6. Leadership: Led a team of 4 engineers and ran hiring for the group. Research_only: met. Uncertainty high.",
+     "flags": [],
+     "to_verify": [
+      "skill:production_ml: no clear evidence"
+     ]
+    },
+    {
+     "rank": null,
+     "profile_id": "p152",
+     "name": "Pooja Singh",
+     "title": "Staff Engineer",
+     "city": "Hyderabad",
+     "score": 0.89,
+     "uncertainty": 0.999,
+     "must_haves": {
+      "skill:production_ml": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Staff Engineer at Zenify (2022-03 to present)",
+         "quote": "Shipped a fraud scoring model to production serving 37M users.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:python": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Staff Engineer at Zenify (2022-03 to present)",
+         "quote": "Owned the Python (pandas) stack end to end, including on-call and capacity planning.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:aws|gcp": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Staff Engineer at Zenify (2022-03 to present)",
+         "quote": "Assisted senior engineers with small Amazon Web Services tasks.",
+         "depth": "weak"
+        }
+       ],
+       "note": null,
+       "p_met": 0.001
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Hyderabad"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "8.9"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2017-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "leadership": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "quote": "Led a team of 4 engineers and ran hiring for the group."
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "exclusion:research_only": {
+       "status": "met",
+       "evidence": [],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "skill:recommender": "not_met"
+     },
+     "rationale": "Production_ml: Shipped a fraud scoring model to production serving 37M users. Python: Owned the Python (pandas) stack end to end, including on-call and capacity planning. Aws or gcp: unknown. Location: Hyderabad. Years: 8.9. Leadership: Led a team of 4 engineers and ran hiring for the group. Research_only: met. Uncertainty high.",
+     "flags": [],
+     "to_verify": [
+      "skill:aws|gcp: no clear evidence"
+     ]
+    }
+   ],
+   "excluded": {
+    "count": 31,
+    "by_failed_must_have": {
+     "leadership": 27,
+     "location": 13,
+     "years": 11,
+     "skill:production_ml": 16,
+     "skill:aws|gcp": 7,
+     "exclusion:research_only": 2,
+     "skill:python": 4
+    },
+    "near_misses": [
+     {
+      "profile_id": "p129",
+      "failed": [
+       "leadership"
+      ]
+     },
+     {
+      "profile_id": "p189",
+      "failed": [
+       "location"
+      ]
+     },
+     {
+      "profile_id": "p014",
+      "failed": [
+       "years"
+      ]
+     },
+     {
+      "profile_id": "p080",
+      "failed": [
+       "leadership"
+      ]
+     },
+     {
+      "profile_id": "p248",
+      "failed": [
+       "leadership"
+      ]
+     }
+    ]
+   },
+   "transferable": [],
+   "rejected_by_recruiter": [],
+   "counts": {
+    "qualified": 4,
+    "provisional": 3,
+    "excluded": 31
+   },
+   "stop_reason": "search space exhausted with 4 qualified",
+   "must_haves": [
+    "skill:production_ml",
+    "skill:python",
+    "skill:aws|gcp",
+    "location",
+    "years",
+    "leadership",
+    "exclusion:research_only"
+   ]
+  },
+  "scenarios": null,
+  "feedback_diffs": [
+   {
+    "before": [
+     "p131",
+     "p056",
+     "p173",
+     "p163"
+    ],
+    "after": [
+     "p131",
+     "p056",
+     "p173",
+     "p163"
+    ],
+    "removed": [],
+    "added": [],
+    "ops": [
+     {
+      "type": "boost_preference",
+      "requirement_id": "skill:recommender",
+      "weight": 2.0
+     }
+    ],
+    "needs_approval": []
+   }
+  ],
+  "saved": "outputs/shortlists/run_26e6a1f04d0f.json",
+  "usage": {
+   "steps": 16,
+   "llm_calls": 9,
+   "tokens_in": 4649,
+   "tokens_out": 1405,
+   "cost_usd": 0.001297,
+   "tool_calls": 45,
+   "ms": 2746.65
+  }
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "run_id": "run_33f2f2d60dec",
+ "brief": "Senior embedded software engineer in Pune, 6+ years, with Rust in production firmware and ISO 26262 functional safety experience.",
+ "requirements": [
+  {
+   "kind": "skill",
+   "strength": "must",
+   "source": "brief",
+   "any_of": [
+    "firmware"
+   ],
+   "id": "skill:firmware"
+  },
+  {
+   "kind": "skill",
+   "strength": "must",
+   "source": "brief",
+   "any_of": [
+    "rust"
+   ],
+   "id": "skill:rust"
+  },
+  {
+   "kind": "skill",
+   "strength": "must",
+   "source": "brief",
+   "any_of": [
+    "iso26262"
+   ],
+   "id": "skill:iso26262"
+  },
+  {
+   "kind": "location",
+   "strength": "must",
+   "source": "brief",
+   "any_of": [
+    "pune"
+   ],
+   "id": "location"
+  },
+  {
+   "kind": "years",
+   "strength": "must",
+   "source": "brief",
+   "min": 6.0,
+   "id": "years"
+  }
+ ],
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "p071",
+   "name": "Ananya Sharma",
+   "title": "Firmware Engineer",
+   "city": "Pune",
+   "score": 1.0655,
+   "uncertainty": 0.003,
+   "must_haves": {
+    "skill:firmware": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+       "quote": "Owned the embedded C stack end to end, including on-call and capacity planning.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[2].description",
+       "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+       "quote": "Built RTOS-based firmware for battery management units.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.997
+    },
+    "skill:rust": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+       "quote": "Rewrote critical modules in Rust, cutting crashes by 10%.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "skill:iso26262": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+       "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Senior Embedded Engineer at Quilllabs (2018-12 to 2019-05)",
+       "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.999
+    },
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "Pune"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "8.3"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2018-12"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    }
+   },
+   "preferences": {},
+   "rationale": "Firmware: Owned the embedded C stack end to end, including on-call and capacity planning. Rust: Rewrote critical modules in Rust, cutting crashes by 10%. Iso26262: Developed ASIL-D software following ISO 26262 and owned the safety case work. Location: Pune. Years: 8.3. Uncertainty low.",
+   "flags": [],
+   "to_verify": []
+  }
+ ],
+ "approved_at": "2026-12-05T13:44:23"
+}

@@ -1,0 +1,448 @@
+{
+ "run_id": "run_35d486429505",
+ "brief": "Site reliability engineer in Bengaluru or remote, 4+ years, with Kubernetes and Terraform. Happy to consider strong Linux sysadmins or DevOps engineers who have run large fleets and can pick up Kubernetes on the job.",
+ "requirements": [
+  {
+   "kind": "location",
+   "strength": "must",
+   "source": "brief",
+   "any_of": [
+    "bengaluru",
+    "remote"
+   ],
+   "id": "location"
+  },
+  {
+   "kind": "years",
+   "strength": "must",
+   "source": "brief",
+   "min": 4.0,
+   "id": "years"
+  },
+  {
+   "kind": "skill",
+   "strength": "must",
+   "source": "clarification",
+   "any_of": [
+    "linux"
+   ],
+   "id": "skill:linux"
+  },
+  {
+   "kind": "skill",
+   "strength": "must",
+   "source": "clarification",
+   "any_of": [
+    "terraform",
+    "pulumi",
+    "cloudformation",
+    "ansible"
+   ],
+   "id": "skill:ansible|cloudformation|pulumi|terraform"
+  },
+  {
+   "kind": "skill",
+   "strength": "prefer",
+   "source": "relaxed must-have",
+   "any_of": [
+    "terraform"
+   ],
+   "id": "skill:terraform"
+  },
+  {
+   "kind": "skill",
+   "strength": "prefer",
+   "source": "brief",
+   "any_of": [
+    "kubernetes"
+   ],
+   "contested": false,
+   "id": "skill:kubernetes"
+  }
+ ],
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "p099",
+   "name": "Farhan Chatterjee",
+   "title": "Platform Engineer",
+   "city": "Bangalore",
+   "score": 1.3995,
+   "uncertainty": 0.001,
+   "must_haves": {
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "Bangalore"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "5.8"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2020-12"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "skill:linux": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Platform Engineer at Sarvlabs (2022-12 to present)",
+       "quote": "Ran a fleet of 1200 Linux servers, handling patching, kernel tuning and incident response.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Platform Engineer at Lumoloop (2020-12 to 2022-10)",
+       "quote": "Ran a fleet of 300 Linux servers, handling patching, kernel tuning and incident response.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.999
+    },
+    "skill:ansible|cloudformation|pulumi|terraform": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Platform Engineer at Sarvlabs (2022-12 to present)",
+       "quote": "Implemented and tuned Terraform components running in production.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Platform Engineer at Lumoloop (2020-12 to 2022-10)",
+       "quote": "Owned the Terraform stack end to end, including on-call and capacity planning.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.999
+    }
+   },
+   "preferences": {
+    "skill:terraform": "met",
+    "skill:kubernetes": "met"
+   },
+   "rationale": "Location: Bangalore. Years: 5.8. Linux: Ran a fleet of 1200 Linux servers, handling patching, kernel tuning and incident response. Ansible or cloudformation or pulumi or terraform: Implemented and tuned Terraform components running in production. Preferences met: terraform, kubernetes. Uncertainty low.",
+   "flags": [],
+   "to_verify": []
+  },
+  {
+   "rank": 2,
+   "profile_id": "p085",
+   "name": "Priya Reddy",
+   "title": "",
+   "city": "Bengaluru",
+   "score": 1.3993,
+   "uncertainty": 0.002,
+   "must_haves": {
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "Bengaluru"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "10.0"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2017-05"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "skill:linux": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Senior Platform Engineer at Kovasoft (2026-04 to present)",
+       "quote": "Ran a fleet of 3300 Linux servers, handling patching, kernel tuning and incident response.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[1].description",
+       "job": "Senior Platform Engineer at Briosoft (2023-07 to 2026-03)",
+       "quote": "Ran a fleet of 300 Linux servers, handling patching, kernel tuning and incident response.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "skill:ansible|cloudformation|pulumi|terraform": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Senior Platform Engineer at Kovasoft (2026-04 to present)",
+       "quote": "Wrote and maintained core Terraform modules used by 11 teams.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Infrastructure Engineer at Taralabs (2017-05 to 2023-06)",
+       "quote": "Implemented and tuned Terraform components running in production.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.999
+    }
+   },
+   "preferences": {
+    "skill:terraform": "met",
+    "skill:kubernetes": "met"
+   },
+   "rationale": "Location: Bengaluru. Years: 10.0. Linux: Ran a fleet of 3300 Linux servers, handling patching, kernel tuning and incident response. Ansible or cloudformation or pulumi or terraform: Wrote and maintained core Terraform modules used by 11 teams. Preferences met: terraform, kubernetes. Uncertainty low (missing_title).",
+   "flags": [
+    "missing_title"
+   ],
+   "to_verify": []
+  },
+  {
+   "rank": 3,
+   "profile_id": "p237",
+   "name": "Zoya Kulkarni",
+   "title": "SRE",
+   "city": "BLR",
+   "score": 1.3738,
+   "uncertainty": 0.003,
+   "must_haves": {
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "BLR"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "5.8"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2020-12"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "skill:linux": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "SRE at Velaworks (2026-02 to present)",
+       "quote": "Ran a fleet of 400 Linux servers, handling patching, kernel tuning and incident response.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.997
+    },
+    "skill:ansible|cloudformation|pulumi|terraform": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "SRE at Velaworks (2026-02 to present)",
+       "quote": "Owned the Terraform stack end to end, including on-call and capacity planning.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Platform Engineer at Kovaworks (2020-12 to 2022-10)",
+       "quote": "Designed and built Terraform services handling 20k requests per second.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    }
+   },
+   "preferences": {
+    "skill:terraform": "met",
+    "skill:kubernetes": "met"
+   },
+   "rationale": "Location: BLR. Years: 5.8. Linux: Ran a fleet of 400 Linux servers, handling patching, kernel tuning and incident response. Ansible or cloudformation or pulumi or terraform: Owned the Terraform stack end to end, including on-call and capacity planning. Preferences met: terraform, kubernetes. Uncertainty low.",
+   "flags": [],
+   "to_verify": []
+  },
+  {
+   "rank": 4,
+   "profile_id": "p194",
+   "name": "Divya Nair",
+   "title": "Platform Engineer",
+   "city": "Remote (India)",
+   "score": 1.349,
+   "uncertainty": 0.002,
+   "must_haves": {
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "Remote (India)"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "5.3"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2021-12"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "skill:linux": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Platform Engineer at Orbilabs (2024-10 to present)",
+       "quote": "Ran a fleet of 800 Linux servers, handling patching, kernel tuning and incident response.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "skill:ansible|cloudformation|pulumi|terraform": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Platform Engineer at Orbilabs (2024-10 to present)",
+       "quote": "Implemented and tuned Terraform components running in production.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    }
+   },
+   "preferences": {
+    "skill:terraform": "met",
+    "skill:kubernetes": "met"
+   },
+   "rationale": "Location: Remote (India). Years: 5.3. Linux: Ran a fleet of 800 Linux servers, handling patching, kernel tuning and incident response. Ansible or cloudformation or pulumi or terraform: Implemented and tuned Terraform components running in production. Preferences met: terraform, kubernetes. Uncertainty low.",
+   "flags": [],
+   "to_verify": []
+  },
+  {
+   "rank": 5,
+   "profile_id": "p031",
+   "name": "Farhan Menon",
+   "title": "Platform Engineer",
+   "city": "Bangalore",
+   "score": 1.3485,
+   "uncertainty": 0.003,
+   "must_haves": {
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "Bangalore"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "7.9"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2019-02"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "skill:linux": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Platform Engineer at Sarvware (2026-04 to present)",
+       "quote": "Ran a fleet of 1700 Linux servers, handling patching, kernel tuning and incident response.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.997
+    },
+    "skill:ansible|cloudformation|pulumi|terraform": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Platform Engineer at Sarvware (2026-04 to present)",
+       "quote": "Designed and built Terraform services handling 27k requests per second.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.997
+    }
+   },
+   "preferences": {
+    "skill:terraform": "met",
+    "skill:kubernetes": "met"
+   },
+   "rationale": "Location: Bangalore. Years: 7.9. Linux: Ran a fleet of 1700 Linux servers, handling patching, kernel tuning and incident response. Ansible or cloudformation or pulumi or terraform: Designed and built Terraform services handling 27k requests per second. Preferences met: terraform, kubernetes. Uncertainty low.",
+   "flags": [],
+   "to_verify": []
+  }
+ ],
+ "approved_at": "2026-12-05T13:44:24"
+}

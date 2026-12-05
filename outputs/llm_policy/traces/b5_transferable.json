@@ -1,0 +1,560 @@
+{
+ "run_id": "run_35d486429505",
+ "usage": {
+  "steps": 6,
+  "llm_calls": 3,
+  "tokens_in": 1413,
+  "tokens_out": 628,
+  "cost_usd": 0.000466,
+  "tool_calls": 24,
+  "ms": 1083.25
+ },
+ "events": [
+  {
+   "seq": 0,
+   "ts": 1796458464.518,
+   "step": 0,
+   "type": "llm_call",
+   "name": "parse_brief",
+   "input": {
+    "chars": 233
+   },
+   "output": "{\"role\":\"hiring\",\"requirements\":[{\"kind\":\"location\",\"strength\":\"must\",\"any_of\":[\"Bengaluru\",\"remote\"],\"aliases\":[]},{\"kind\":\"years\",\"strength\":\"must\",\"min\":4,\"max\":null,\"any_of\":[],\"aliases\":[]},{\"kind\":\"skill\",\"strength\":\"must\",\"any_of\":[\"Kubernetes\",\"Terraform\"],\"aliases\":[]},{\"kind\":\"skill\",\"strength\":\"must\",\"any_of\":[\"Linux sysadmin\",\"DevOps engineer\"],\"aliases\":[]},{\"kind\":\"skill\",\"strength\":",
+   "ms": 690.59,
+   "tokens_in": 404,
+   "tokens_out": 496,
+   "cost_usd": 0.000247,
+   "ok": true
+  },
+  {
+   "seq": 1,
+   "ts": 1796458464.519,
+   "step": 0,
+   "type": "decision",
+   "name": "parse_brief",
+   "input": null,
+   "output": {
+    "parser": "hybrid",
+    "requirements": [
+     "must:skill:terraform",
+     "must:skill:kubernetes",
+     "must:location",
+     "must:years"
+    ],
+    "questions": [
+     "q_learnable_kubernetes",
+     "q1",
+     "q2",
+     "q3"
+    ]
+   },
+   "ms": 691.66
+  },
+  {
+   "seq": 2,
+   "ts": 1796458464.519,
+   "step": 1,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "first search: must-have skills, city filter on",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 3,
+   "ts": 1796458464.519,
+   "step": 1,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "terraform kubernetes site reliability",
+    "cities": [
+     "bengaluru",
+     "remote"
+    ],
+    "limit": 25
+   },
+   "output": "21 results",
+   "ms": 0.54,
+   "attempt": 1
+  },
+  {
+   "seq": 4,
+   "ts": 1796458464.519,
+   "step": 2,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "21 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 5,
+   "ts": 1796458464.519,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p225"
+   },
+   "output": "p225",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 6,
+   "ts": 1796458464.52,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p194"
+   },
+   "output": "p194",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 7,
+   "ts": 1796458464.52,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p085"
+   },
+   "output": "p085",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 8,
+   "ts": 1796458464.52,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p103"
+   },
+   "output": "p103",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 9,
+   "ts": 1796458464.521,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p066"
+   },
+   "output": "p066",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 10,
+   "ts": 1796458464.521,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p237"
+   },
+   "output": "p237",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 11,
+   "ts": 1796458464.521,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p099"
+   },
+   "output": "p099",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 12,
+   "ts": 1796458464.522,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p031"
+   },
+   "output": "p031",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 13,
+   "ts": 1796458464.522,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p214"
+   },
+   "output": "p214",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 14,
+   "ts": 1796458464.522,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p052"
+   },
+   "output": "p052",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 15,
+   "ts": 1796458464.523,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p093"
+   },
+   "output": "p093",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 16,
+   "ts": 1796458464.523,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p141"
+   },
+   "output": "p141",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 17,
+   "ts": 1796458464.523,
+   "step": 2,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 12,
+    "new_qualified": 5,
+    "qualified": 5,
+    "provisional": 3,
+    "excluded": 4
+   },
+   "ms": null
+  },
+  {
+   "seq": 18,
+   "ts": 1796458464.523,
+   "step": 3,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "9 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 19,
+   "ts": 1796458464.523,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p021"
+   },
+   "output": "p021",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 20,
+   "ts": 1796458464.523,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p158"
+   },
+   "output": "p158",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 21,
+   "ts": 1796458464.524,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p188"
+   },
+   "output": "p188",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 22,
+   "ts": 1796458464.524,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p124"
+   },
+   "output": "p124",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 23,
+   "ts": 1796458464.524,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p230"
+   },
+   "output": "p230",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 24,
+   "ts": 1796458464.525,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p177"
+   },
+   "output": "p177",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 25,
+   "ts": 1796458464.525,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p115"
+   },
+   "output": "p115",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 26,
+   "ts": 1796458464.526,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p098"
+   },
+   "output": "p098",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 27,
+   "ts": 1796458464.526,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p042"
+   },
+   "output": "p042",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 28,
+   "ts": 1796458464.526,
+   "step": 3,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 9,
+    "new_qualified": 0,
+    "qualified": 5,
+    "provisional": 3,
+    "excluded": 13
+   },
+   "ms": null
+  },
+  {
+   "seq": 29,
+   "ts": 1796458464.69,
+   "step": 3,
+   "type": "llm_call",
+   "name": "choose_action",
+   "input": {
+    "chars": 1050
+   },
+   "output": "{\"action\":\"stop\",\"args\":{},\"reason\":\"Target number of qualified candidates reached\"}",
+   "ms": 163.13,
+   "tokens_in": 476,
+   "tokens_out": 49,
+   "cost_usd": 9.9e-05,
+   "ok": true
+  },
+  {
+   "seq": 30,
+   "ts": 1796458464.69,
+   "step": 4,
+   "type": "decision",
+   "name": "stop",
+   "input": {},
+   "output": "Target number of qualified candidates reached",
+   "ms": null,
+   "policy": "llm"
+  },
+  {
+   "seq": 31,
+   "ts": 1796458464.708,
+   "step": 4,
+   "type": "decision",
+   "name": "apply_clarification",
+   "input": "Kubernetes can be learned on the job. Must have production Linux and an infrastructure-as-code tool (Terraform, Pulumi, CloudFormation or Ansible). Bengaluru or remote, 4+ years.",
+   "output": {
+    "requirements": [
+     "must:skill:terraform",
+     "must:skill:kubernetes",
+     "must:location",
+     "must:years",
+     "must:skill:linux"
+    ],
+    "pending_changes": [
+     "chg_518ce559",
+     "chg_809803ae"
+    ]
+   },
+   "ms": null
+  },
+  {
+   "seq": 32,
+   "ts": 1796458464.716,
+   "step": 4,
+   "type": "human",
+   "name": "approve_change",
+   "input": "chg_518ce559",
+   "output": "replace must:skill:terraform -> must:skill:ansible|cloudformation|pulumi|terraform",
+   "ms": null
+  },
+  {
+   "seq": 33,
+   "ts": 1796458464.723,
+   "step": 4,
+   "type": "human",
+   "name": "approve_change",
+   "input": "chg_809803ae",
+   "output": "relax must:skill:kubernetes -> prefer:skill:kubernetes",
+   "ms": null
+  },
+  {
+   "seq": 34,
+   "ts": 1796458464.733,
+   "step": 5,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 35,
+   "ts": 1796458464.734,
+   "step": 5,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "linux terraform pulumi cloudformation ansible site reliability",
+    "cities": [
+     "bengaluru",
+     "remote"
+    ],
+    "limit": 25
+   },
+   "output": "19 results",
+   "ms": 0.76,
+   "attempt": 1
+  },
+  {
+   "seq": 36,
+   "ts": 1796458464.937,
+   "step": 5,
+   "type": "llm_call",
+   "name": "choose_action",
+   "input": {
+    "chars": 1251
+   },
+   "output": "{\"action\":\"stop\",\"args\":{},\"reason\":\"Enough qualified candidates already found\"}",
+   "ms": 203.27,
+   "tokens_in": 533,
+   "tokens_out": 83,
+   "cost_usd": 0.00012,
+   "ok": true
+  },
+  {
+   "seq": 37,
+   "ts": 1796458464.937,
+   "step": 6,
+   "type": "decision",
+   "name": "stop",
+   "input": {},
+   "output": "Enough qualified candidates already found",
+   "ms": null,
+   "policy": "llm"
+  },
+  {
+   "seq": 38,
+   "ts": 1796458464.955,
+   "step": 6,
+   "type": "human",
+   "name": "approve_shortlist",
+   "input": "scripted-recruiter",
+   "output": null,
+   "ms": null
+  },
+  {
+   "seq": 39,
+   "ts": 1796458464.96,
+   "step": 6,
+   "type": "tool_call",
+   "name": "save_shortlist",
+   "input": {
+    "run_id": "run_35d486429505"
+   },
+   "output": {
+    "saved": "outputs/shortlists/run_35d486429505.json"
+   },
+   "ms": 1.99,
+   "attempt": 1
+  }
+ ]
+}

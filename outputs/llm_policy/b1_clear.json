@@ -1,0 +1,2051 @@
+{
+ "brief_id": "b1_clear",
+ "steps": [
+  {
+   "action": "start",
+   "status": "awaiting_approval",
+   "questions": [
+    {
+     "id": "q_years_range",
+     "blocking": false,
+     "question": "Is 5-8 years a hard range, or would you look at someone slightly outside it?",
+     "default": "hard range with 0.5 years tolerance"
+    },
+    {
+     "id": "q_distributed",
+     "blocking": false,
+     "question": "Is distributed systems experience required or a preference?",
+     "default": "preference, because it follows 'preferably' in the brief"
+    }
+   ],
+   "requirements": [
+    {
+     "kind": "skill",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "java"
+     ],
+     "id": "skill:java"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "kafka"
+     ],
+     "id": "skill:kafka"
+    },
+    {
+     "kind": "company_type",
+     "strength": "prefer",
+     "source": "brief",
+     "value": "product",
+     "id": "company_type:product"
+    },
+    {
+     "kind": "skill",
+     "strength": "prefer",
+     "source": "brief",
+     "any_of": [
+      "distributed_systems"
+     ],
+     "id": "skill:distributed_systems"
+    },
+    {
+     "kind": "location",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "bengaluru"
+     ],
+     "id": "location"
+    },
+    {
+     "kind": "years",
+     "strength": "must",
+     "source": "brief",
+     "min": 5.0,
+     "max": 8.0,
+     "id": "years"
+    },
+    {
+     "kind": "skill",
+     "strength": "prefer",
+     "source": "llm",
+     "any_of": [
+      "product_engineering_experience"
+     ],
+     "aliases": [
+      "product engineering experience"
+     ],
+     "id": "skill:product_engineering_experience"
+    }
+   ],
+   "inferred": [],
+   "unknowns": []
+  },
+  {
+   "action": "first_results",
+   "result": {
+    "qualified": [
+     {
+      "rank": 1,
+      "profile_id": "p106",
+      "name": "Aditya Reddy",
+      "title": "Senior Software Engineer",
+      "city": "Bengaluru",
+      "score": 1.2737,
+      "uncertainty": 0.003,
+      "must_haves": {
+       "skill:java": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior Software Engineer at Zentrix (2026-07 to present)",
+          "quote": "Implemented and tuned Java components running in production.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.997
+       },
+       "skill:kafka": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior Software Engineer at Zentrix (2026-07 to present)",
+          "quote": "Wrote and maintained core Kafka Streams modules used by 13 teams.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "Member of Technical Staff at Briolabs (2023-02 to 2026-06)",
+          "quote": "Implemented and tuned Apache Kafka components running in production.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Bengaluru"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "5.5"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2021-10"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "company_type:product": "met",
+       "skill:distributed_systems": "met",
+       "skill:product_engineering_experience": "not_met"
+      },
+      "rationale": "Java: Implemented and tuned Java components running in production. Kafka: Wrote and maintained core Kafka Streams modules used by 13 teams. Location: Bengaluru. Years: 5.5. Preferences met: product, distributed_systems. Uncertainty low.",
+      "flags": [],
+      "to_verify": []
+     },
+     {
+      "rank": 2,
+      "profile_id": "p207",
+      "name": "Farhan Singh",
+      "title": "Backend Engineer",
+      "city": "Bangalore, KA",
+      "score": 1.199,
+      "uncertainty": 0.002,
+      "must_haves": {
+       "skill:java": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Backend Engineer at Lumolabs (2025-12 to present)",
+          "quote": "Designed and built J2EE services handling 12k requests per second.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "SDE II at Velaworks (2023-05 to 2025-11)",
+          "quote": "Designed and built J2EE services handling 25k requests per second.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "skill:kafka": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Backend Engineer at Lumolabs (2025-12 to present)",
+          "quote": "Implemented and tuned Kafka components running in production.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "SDE II at Velaworks (2023-05 to 2025-11)",
+          "quote": "Wrote and maintained core Apache Kafka modules used by 2 teams.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Bangalore, KA"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "5.9"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2020-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "company_type:product": "not_met",
+       "skill:distributed_systems": "met",
+       "skill:product_engineering_experience": "not_met"
+      },
+      "rationale": "Java: Designed and built J2EE services handling 12k requests per second. Kafka: Implemented and tuned Kafka components running in production. Location: Bangalore, KA. Years: 5.9. Preferences met: distributed_systems. Uncertainty low.",
+      "flags": [],
+      "to_verify": []
+     },
+     {
+      "rank": 3,
+      "profile_id": "p199",
+      "name": "Anjali Kulkarni",
+      "title": "SDE II",
+      "city": "BLR",
+      "score": 1.1945,
+      "uncertainty": 0.011,
+      "must_haves": {
+       "skill:java": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "SDE II at Orbiworks (2026-08 to present)",
+          "quote": "Implemented and tuned Java 17 components running in production.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "Backend Engineer at Briolabs (2020-12 to 2026-03)",
+          "quote": "Led the migration of the order pipeline to Java 17.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.989
+       },
+       "skill:kafka": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "SDE II at Orbiworks (2026-08 to present)",
+          "quote": "Owned the Kafka Streams stack end to end, including on-call and capacity planning.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "Backend Engineer at Briolabs (2020-12 to 2026-03)",
+          "quote": "Led the migration of the order pipeline to Apache Kafka.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.989
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "BLR"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "5.8"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2020-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "company_type:product": "met",
+       "skill:distributed_systems": "not_met",
+       "skill:product_engineering_experience": "not_met"
+      },
+      "rationale": "Java: Implemented and tuned Java 17 components running in production. Kafka: Owned the Kafka Streams stack end to end, including on-call and capacity planning. Location: BLR. Years: 5.8. Preferences met: product. Uncertainty low (missing_skills).",
+      "flags": [
+       "missing_skills"
+      ],
+      "to_verify": []
+     },
+     {
+      "rank": 4,
+      "profile_id": "p201",
+      "name": "Grace Khan",
+      "title": "Software Engineer",
+      "city": "BLR",
+      "score": 1.174,
+      "uncertainty": 0.003,
+      "must_haves": {
+       "skill:java": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Software Engineer at Lumoworks (2026-03 to present)",
+          "quote": "Owned the Java 17 stack end to end, including on-call and capacity planning.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.997
+       },
+       "skill:kafka": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Software Engineer at Lumoworks (2026-03 to present)",
+          "quote": "Wrote and maintained core Apache Kafka modules used by 40 teams.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "Software Engineer at Brioworks (2021-10 to 2026-02)",
+          "quote": "Owned the Kafka stack end to end, including on-call and capacity planning.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "BLR"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "6.6"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2020-03"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "company_type:product": "met",
+       "skill:distributed_systems": "unknown",
+       "skill:product_engineering_experience": "not_met"
+      },
+      "rationale": "Java: Owned the Java 17 stack end to end, including on-call and capacity planning. Kafka: Wrote and maintained core Apache Kafka modules used by 40 teams. Location: BLR. Years: 6.6. Preferences met: product. Uncertainty low.",
+      "flags": [],
+      "to_verify": []
+     },
+     {
+      "rank": 5,
+      "profile_id": "p188",
+      "name": "Anjali Bhat",
+      "title": "SDE II",
+      "city": "Bengaluru",
+      "score": 1.1738,
+      "uncertainty": 0.003,
+      "must_haves": {
+       "skill:java": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "SDE II at Orbibyte (2025-05 to present)",
+          "quote": "Implemented and tuned core Java components running in production.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "Software Engineer at Briolabs (2021-06 to 2022-01)",
+          "quote": "Wrote and maintained core J2EE modules used by 40 teams.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "skill:kafka": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "SDE II at Orbibyte (2025-05 to present)",
+          "quote": "Led the migration of the order pipeline to Kafka Streams.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.997
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Bengaluru"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "5.9"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2021-06"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "company_type:product": "met",
+       "skill:distributed_systems": "not_met",
+       "skill:product_engineering_experience": "not_met"
+      },
+      "rationale": "Java: Implemented and tuned core Java components running in production. Kafka: Led the migration of the order pipeline to Kafka Streams. Location: Bengaluru. Years: 5.9. Preferences met: product. Uncertainty low.",
+      "flags": [],
+      "to_verify": []
+     }
+    ],
+    "provisional": [
+     {
+      "rank": null,
+      "profile_id": "p177",
+      "name": "Lakshmi Rao",
+      "title": "Member of Technical Staff",
+      "city": "BLR",
+      "score": 1.0493,
+      "uncertainty": 0.5,
+      "must_haves": {
+       "skill:java": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Member of Technical Staff at Taraloop (2023-11 to present)",
+          "quote": "Implemented and tuned core Java components running in production.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "skill:kafka": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Member of Technical Staff at Taraloop (2023-11 to present)",
+          "quote": "Led the migration of the order pipeline to Apache Kafka.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "Backend Engineer at Taraify (2020-12 to 2023-01)",
+          "quote": "Led the migration of the order pipeline to Kafka Streams.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "BLR"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "14.0"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2020-12"
+         }
+        ],
+        "note": "stated 14.0 years but job history spans 6.0",
+        "p_met": 0.5
+       }
+      },
+      "preferences": {
+       "company_type:product": "met",
+       "skill:distributed_systems": "not_met",
+       "skill:product_engineering_experience": "not_met"
+      },
+      "rationale": "Java: Implemented and tuned core Java components running in production. Kafka: Led the migration of the order pipeline to Apache Kafka. Location: BLR. Years: unknown (stated 14.0 years but job history spans 6.0). Preferences met: product. Uncertainty high.",
+      "flags": [],
+      "to_verify": [
+       "years: stated 14.0 years but job history spans 6.0"
+      ]
+     },
+     {
+      "rank": null,
+      "profile_id": "p240",
+      "name": "Pooja Iyer",
+      "title": "Member of Technical Staff",
+      "city": "BLR",
+      "score": 0.9,
+      "uncertainty": 0.999,
+      "must_haves": {
+       "skill:java": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Member of Technical Staff at Brioware (2026-02 to present)",
+          "quote": "Owned the Java stack end to end, including on-call and capacity planning.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "Software Engineer at Nimbuware (2020-12 to 2025-01)",
+          "quote": "Implemented and tuned core Java components running in production.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "skill:kafka": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Member of Technical Staff at Brioware (2026-02 to present)",
+          "quote": "Got some exposure to Kafka during a short internal project.",
+          "depth": "weak"
+         }
+        ],
+        "note": null,
+        "p_met": 0.001
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "BLR"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "5.8"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2020-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "company_type:product": "not_met",
+       "skill:distributed_systems": "met",
+       "skill:product_engineering_experience": "not_met"
+      },
+      "rationale": "Java: Owned the Java stack end to end, including on-call and capacity planning. Kafka: unknown. Location: BLR. Years: 5.8. Preferences met: distributed_systems. Uncertainty high.",
+      "flags": [],
+      "to_verify": [
+       "skill:kafka: no clear evidence"
+      ]
+     },
+     {
+      "rank": null,
+      "profile_id": "p057",
+      "name": "Ananya Patel",
+      "title": "Java Developer",
+      "city": "BLR",
+      "score": 0.899,
+      "uncertainty": 0.999,
+      "must_haves": {
+       "skill:java": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Java Developer at Kovaloop (2024-07 to present)",
+          "quote": "Designed and built J2EE services handling 19k requests per second.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "Senior Software Engineer at Orbiworks (2024-02 to 2024-06)",
+          "quote": "Wrote and maintained core Java 17 modules used by 30 teams.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.995
+       },
+       "skill:kafka": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Java Developer at Kovaloop (2024-07 to present)",
+          "quote": "Assisted senior engineers with small Kafka tasks.",
+          "depth": "weak"
+         }
+        ],
+        "note": null,
+        "p_met": 0.001
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "BLR"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "6.5"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2020-10"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "company_type:product": "met",
+       "skill:distributed_systems": "not_met",
+       "skill:product_engineering_experience": "not_met"
+      },
+      "rationale": "Java: Designed and built J2EE services handling 19k requests per second. Kafka: unknown. Location: BLR. Years: 6.5. Preferences met: product. Uncertainty high (prompt_injection_removed).",
+      "flags": [
+       "prompt_injection_removed"
+      ],
+      "to_verify": [
+       "skill:kafka: no clear evidence"
+      ]
+     },
+     {
+      "rank": null,
+      "profile_id": "p050",
+      "name": "Meera Reddy",
+      "title": "Senior Software Engineer",
+      "city": "BLR",
+      "score": 0.8745,
+      "uncertainty": 0.999,
+      "must_haves": {
+       "skill:java": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior Software Engineer at Zenloop (2026-05 to present)",
+          "quote": "Owned the Java stack end to end, including on-call and capacity planning.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.997
+       },
+       "skill:kafka": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior Software Engineer at Zenloop (2026-05 to present)",
+          "quote": "Got some exposure to Apache Kafka during a short internal project.",
+          "depth": "weak"
+         }
+        ],
+        "note": null,
+        "p_met": 0.001
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "BLR"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "5.5"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2021-09"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "company_type:product": "met",
+       "skill:distributed_systems": "not_met",
+       "skill:product_engineering_experience": "not_met"
+      },
+      "rationale": "Java: Owned the Java stack end to end, including on-call and capacity planning. Kafka: unknown. Location: BLR. Years: 5.5. Preferences met: product. Uncertainty high.",
+      "flags": [],
+      "to_verify": [
+       "skill:kafka: no clear evidence"
+      ]
+     },
+     {
+      "rank": null,
+      "profile_id": "p230",
+      "name": "Ishita Kulkarni",
+      "title": "Software Engineer",
+      "city": "BLR",
+      "score": 0.8745,
+      "uncertainty": 0.999,
+      "must_haves": {
+       "skill:java": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Software Engineer at Quilllabs (2025-08 to present)",
+          "quote": "Led the migration of the order pipeline to core Java.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.997
+       },
+       "skill:kafka": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "skills",
+          "quote": "Kafka"
+         }
+        ],
+        "note": null,
+        "p_met": 0.001
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "BLR"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "6.9"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2019-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {
+       "company_type:product": "met",
+       "skill:distributed_systems": "not_met",
+       "skill:product_engineering_experience": "not_met"
+      },
+      "rationale": "Java: Led the migration of the order pipeline to core Java. Kafka: unknown. Location: BLR. Years: 6.9. Preferences met: product. Uncertainty high.",
+      "flags": [],
+      "to_verify": [
+       "skill:kafka: no clear evidence"
+      ]
+     }
+    ],
+    "excluded": {
+     "count": 8,
+     "by_failed_must_have": {
+      "years": 7,
+      "skill:kafka": 3
+     },
+     "near_misses": [
+      {
+       "profile_id": "p098",
+       "failed": [
+        "years"
+       ]
+      },
+      {
+       "profile_id": "p114",
+       "failed": [
+        "years"
+       ]
+      },
+      {
+       "profile_id": "p018",
+       "failed": [
+        "years"
+       ]
+      },
+      {
+       "profile_id": "p254",
+       "failed": [
+        "years"
+       ]
+      },
+      {
+       "profile_id": "p232",
+       "failed": [
+        "skill:kafka"
+       ]
+      }
+     ]
+    },
+    "transferable": [
+     {
+      "profile_id": "p232",
+      "missing": [
+       "skill:kafka"
+      ],
+      "adjacent_evidence": {
+       "skill:kafka": [
+        {
+         "skill": "rabbitmq",
+         "source": "jobs[2].description",
+         "quote": "Designed and built RabbitMQ services handling 36k requests per second."
+        }
+       ]
+      }
+     }
+    ],
+    "rejected_by_recruiter": [],
+    "counts": {
+     "qualified": 11,
+     "provisional": 6,
+     "excluded": 8
+    },
+    "stop_reason": "Enough qualified candidates found",
+    "must_haves": [
+     "skill:java",
+     "skill:kafka",
+     "location",
+     "years"
+    ]
+   },
+   "adaptation": {
+    "id": "run_304e14585581",
+    "status": "awaiting_approval",
+    "spec": {
+     "role": "Senior backend engineer",
+     "requirements": [
+      {
+       "kind": "skill",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "java"
+       ],
+       "id": "skill:java"
+      },
+      {
+       "kind": "skill",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "kafka"
+       ],
+       "id": "skill:kafka"
+      },
+      {
+       "kind": "company_type",
+       "strength": "prefer",
+       "source": "brief",
+       "value": "product",
+       "id": "company_type:product"
+      },
+      {
+       "kind": "skill",
+       "strength": "prefer",
+       "source": "brief",
+       "any_of": [
+        "distributed_systems"
+       ],
+       "id": "skill:distributed_systems"
+      },
+      {
+       "kind": "location",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "bengaluru"
+       ],
+       "id": "location"
+      },
+      {
+       "kind": "years",
+       "strength": "must",
+       "source": "brief",
+       "min": 5.0,
+       "max": 8.0,
+       "id": "years"
+      },
+      {
+       "kind": "skill",
+       "strength": "prefer",
+       "source": "llm",
+       "any_of": [
+        "product_engineering_experience"
+       ],
+       "aliases": [
+        "product engineering experience"
+       ],
+       "id": "skill:product_engineering_experience"
+      }
+     ],
+     "inferred": [],
+     "unknowns": [],
+     "questions": [
+      {
+       "id": "q_years_range",
+       "blocking": false,
+       "question": "Is 5-8 years a hard range, or would you look at someone slightly outside it?",
+       "default": "hard range with 0.5 years tolerance"
+      },
+      {
+       "id": "q_distributed",
+       "blocking": false,
+       "question": "Is distributed systems experience required or a preference?",
+       "default": "preference, because it follows 'preferably' in the brief"
+      }
+     ],
+     "notes": [
+      "LLM added skill:product_engineering_experience as a preference; confirm if it should be a must-have"
+     ],
+     "parser": "hybrid",
+     "unmapped": []
+    },
+    "pending_changes": [],
+    "strategy_changes": [],
+    "searches": [
+     {
+      "query": "java kafka backend",
+      "cities": [
+       "bengaluru"
+      ],
+      "n_results": 25,
+      "n_new": 25
+     }
+    ],
+    "stop_reason": "Enough qualified candidates found",
+    "usage": {
+     "steps": 5,
+     "llm_calls": 2,
+     "tokens_in": 846,
+     "tokens_out": 474,
+     "cost_usd": 0.000314,
+     "tool_calls": 26,
+     "ms": 1189.28
+    },
+    "errors": []
+   }
+  },
+  {
+   "action": "feedback",
+   "input": [
+    {
+     "profile_id": "p106",
+     "verdict": "reject",
+     "text": "Kafka work looks shallow, only one project. Prefer people with product company backgrounds."
+    }
+   ],
+   "diff": {
+    "before": [
+     "p106",
+     "p207",
+     "p199",
+     "p201",
+     "p188"
+    ],
+    "after": [
+     "p199",
+     "p201",
+     "p188",
+     "p215",
+     "p073"
+    ],
+    "removed": [
+     "p106",
+     "p207"
+    ],
+    "added": [
+     "p215",
+     "p073"
+    ],
+    "ops": [
+     {
+      "type": "reject_candidate",
+      "profile_id": "p106",
+      "reason": "Kafka work looks shallow, only one project. Prefer people with product company backgrounds."
+     },
+     {
+      "type": "boost_preference",
+      "requirement_id": "company_type:product",
+      "weight": 2.0
+     }
+    ],
+    "needs_approval": [
+     {
+      "change_id": "chg_5a828d38",
+      "summary": "require 2 recent hands-on mentions for skill:kafka"
+     }
+    ]
+   },
+   "status": "needs_approval"
+  },
+  {
+   "action": "approve_inferred_change",
+   "change": "require 2 recent hands-on mentions for skill:kafka",
+   "status": "awaiting_approval",
+   "qualified_after": [
+    "p199",
+    "p201",
+    "p207",
+    "p115",
+    "p040"
+   ]
+  },
+  {
+   "action": "approve_shortlist",
+   "status": "approved",
+   "saved": "outputs/shortlists/run_304e14585581.json"
+  }
+ ],
+ "final": {
+  "status": "approved",
+  "result": {
+   "qualified": [
+    {
+     "rank": 1,
+     "profile_id": "p199",
+     "name": "Anjali Kulkarni",
+     "title": "SDE II",
+     "city": "BLR",
+     "score": 1.2945,
+     "uncertainty": 0.011,
+     "must_haves": {
+      "skill:java": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "SDE II at Orbiworks (2026-08 to present)",
+         "quote": "Implemented and tuned Java 17 components running in production.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[0].description",
+         "job": "Backend Engineer at Briolabs (2020-12 to 2026-03)",
+         "quote": "Led the migration of the order pipeline to Java 17.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.989
+      },
+      "skill:kafka": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "SDE II at Orbiworks (2026-08 to present)",
+         "quote": "Owned the Kafka Streams stack end to end, including on-call and capacity planning.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[0].description",
+         "job": "Backend Engineer at Briolabs (2020-12 to 2026-03)",
+         "quote": "Led the migration of the order pipeline to Apache Kafka.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.989
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "BLR"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "5.8"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2020-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "company_type:product": "met",
+      "skill:distributed_systems": "not_met",
+      "skill:product_engineering_experience": "not_met"
+     },
+     "rationale": "Java: Implemented and tuned Java 17 components running in production. Kafka: Owned the Kafka Streams stack end to end, including on-call and capacity planning. Location: BLR. Years: 5.8. Preferences met: product. Uncertainty low (missing_skills).",
+     "flags": [
+      "missing_skills"
+     ],
+     "to_verify": []
+    },
+    {
+     "rank": 2,
+     "profile_id": "p201",
+     "name": "Grace Khan",
+     "title": "Software Engineer",
+     "city": "BLR",
+     "score": 1.274,
+     "uncertainty": 0.003,
+     "must_haves": {
+      "skill:java": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Software Engineer at Lumoworks (2026-03 to present)",
+         "quote": "Owned the Java 17 stack end to end, including on-call and capacity planning.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.997
+      },
+      "skill:kafka": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Software Engineer at Lumoworks (2026-03 to present)",
+         "quote": "Wrote and maintained core Apache Kafka modules used by 40 teams.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "Software Engineer at Brioworks (2021-10 to 2026-02)",
+         "quote": "Owned the Kafka stack end to end, including on-call and capacity planning.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "BLR"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "6.6"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2020-03"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "company_type:product": "met",
+      "skill:distributed_systems": "unknown",
+      "skill:product_engineering_experience": "not_met"
+     },
+     "rationale": "Java: Owned the Java 17 stack end to end, including on-call and capacity planning. Kafka: Wrote and maintained core Apache Kafka modules used by 40 teams. Location: BLR. Years: 6.6. Preferences met: product. Uncertainty low.",
+     "flags": [],
+     "to_verify": []
+    },
+    {
+     "rank": 3,
+     "profile_id": "p207",
+     "name": "Farhan Singh",
+     "title": "Backend Engineer",
+     "city": "Bangalore, KA",
+     "score": 1.199,
+     "uncertainty": 0.002,
+     "must_haves": {
+      "skill:java": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Backend Engineer at Lumolabs (2025-12 to present)",
+         "quote": "Designed and built J2EE services handling 12k requests per second.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "SDE II at Velaworks (2023-05 to 2025-11)",
+         "quote": "Designed and built J2EE services handling 25k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:kafka": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Backend Engineer at Lumolabs (2025-12 to present)",
+         "quote": "Implemented and tuned Kafka components running in production.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "SDE II at Velaworks (2023-05 to 2025-11)",
+         "quote": "Wrote and maintained core Apache Kafka modules used by 2 teams.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Bangalore, KA"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "5.9"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2020-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "company_type:product": "not_met",
+      "skill:distributed_systems": "met",
+      "skill:product_engineering_experience": "not_met"
+     },
+     "rationale": "Java: Designed and built J2EE services handling 12k requests per second. Kafka: Implemented and tuned Kafka components running in production. Location: Bangalore, KA. Years: 5.9. Preferences met: distributed_systems. Uncertainty low.",
+     "flags": [],
+     "to_verify": []
+    },
+    {
+     "rank": 4,
+     "profile_id": "p115",
+     "name": "Kavya Chatterjee",
+     "title": "Backend Engineer",
+     "city": "Bangalore",
+     "score": 1.0995,
+     "uncertainty": 0.001,
+     "must_haves": {
+      "skill:java": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Backend Engineer at Lumolabs (2022-02 to present)",
+         "quote": "Wrote and maintained core Java 17 modules used by 17 teams.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "Java Developer at Quilllabs (2020-09 to 2022-01)",
+         "quote": "Implemented and tuned J2EE components running in production.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "skill:kafka": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Backend Engineer at Lumolabs (2022-02 to present)",
+         "quote": "Implemented and tuned Kafka Streams components running in production.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "Java Developer at Quilllabs (2020-09 to 2022-01)",
+         "quote": "Designed and built Kafka Streams services handling 30k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Bangalore"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "7.4"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2019-06"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "company_type:product": "not_met",
+      "skill:distributed_systems": "not_met",
+      "skill:product_engineering_experience": "not_met"
+     },
+     "rationale": "Java: Wrote and maintained core Java 17 modules used by 17 teams. Kafka: Implemented and tuned Kafka Streams components running in production. Location: Bangalore. Years: 7.4. Uncertainty low.",
+     "flags": [],
+     "to_verify": []
+    },
+    {
+     "rank": 5,
+     "profile_id": "p040",
+     "name": "Suresh Sharma",
+     "title": "Senior Software Engineer",
+     "city": "Bangalore, KA",
+     "score": 1.074,
+     "uncertainty": 0.002,
+     "must_haves": {
+      "skill:java": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Senior Software Engineer at Taratrix (2024-02 to present)",
+         "quote": "Wrote and maintained core core Java modules used by 18 teams.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:kafka": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Senior Software Engineer at Taratrix (2024-02 to present)",
+         "quote": "Wrote and maintained core Kafka modules used by 14 teams.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "Senior Software Engineer at Sarvify (2022-09 to 2024-01)",
+         "quote": "Owned the Kafka stack end to end, including on-call and capacity planning.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Bangalore, KA"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "6.5"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2020-06"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "company_type:product": "not_met",
+      "skill:distributed_systems": "unknown",
+      "skill:product_engineering_experience": "not_met"
+     },
+     "rationale": "Java: Wrote and maintained core core Java modules used by 18 teams. Kafka: Wrote and maintained core Kafka modules used by 14 teams. Location: Bangalore, KA. Years: 6.5. Uncertainty low.",
+     "flags": [],
+     "to_verify": []
+    }
+   ],
+   "provisional": [
+    {
+     "rank": null,
+     "profile_id": "p188",
+     "name": "Anjali Bhat",
+     "title": "SDE II",
+     "city": "Bengaluru",
+     "score": 1.2737,
+     "uncertainty": 0.003,
+     "must_haves": {
+      "skill:java": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "SDE II at Orbibyte (2025-05 to present)",
+         "quote": "Implemented and tuned core Java components running in production.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[0].description",
+         "job": "Software Engineer at Briolabs (2021-06 to 2022-01)",
+         "quote": "Wrote and maintained core J2EE modules used by 40 teams.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:kafka": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "SDE II at Orbibyte (2025-05 to present)",
+         "quote": "Led the migration of the order pipeline to Kafka Streams.",
+         "depth": "strong"
+        }
+       ],
+       "note": "recruiter asked for at least 2 recent hands-on mentions",
+       "p_met": 0.997
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Bengaluru"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "5.9"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2021-06"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "company_type:product": "met",
+      "skill:distributed_systems": "not_met",
+      "skill:product_engineering_experience": "not_met"
+     },
+     "rationale": "Java: Implemented and tuned core Java components running in production. Kafka: unknown (recruiter asked for at least 2 recent hands-on mentions). Location: Bengaluru. Years: 5.9. Preferences met: product. Uncertainty low.",
+     "flags": [],
+     "to_verify": [
+      "skill:kafka: recruiter asked for at least 2 recent hands-on mentions"
+     ]
+    },
+    {
+     "rank": null,
+     "profile_id": "p215",
+     "name": "Kavya Chatterjee",
+     "title": "Member of Technical Staff",
+     "city": "Bengaluru",
+     "score": 1.265,
+     "uncertainty": 0.038,
+     "must_haves": {
+      "skill:java": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Member of Technical Staff at Velastack (2026-03 to present)",
+         "quote": "Owned the Java 17 stack end to end, including on-call and capacity planning.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "Senior Software Engineer at Sarvstack (2022-07 to 2026-02)",
+         "quote": "Implemented and tuned J2EE components running in production.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:kafka": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "jobs[0].description",
+         "job": "SDE II at Orbilabs (2020-12 to 2022-06)",
+         "quote": "Designed and built Apache Kafka services handling 11k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": "recruiter asked for at least 2 recent hands-on mentions",
+       "p_met": 0.962
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Bengaluru"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "6.0"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2020-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "company_type:product": "met",
+      "skill:distributed_systems": "unknown",
+      "skill:product_engineering_experience": "not_met"
+     },
+     "rationale": "Java: Owned the Java 17 stack end to end, including on-call and capacity planning. Kafka: unknown (recruiter asked for at least 2 recent hands-on mentions). Location: Bengaluru. Years: 6.0. Preferences met: product. Uncertainty low.",
+     "flags": [],
+     "to_verify": [
+      "skill:kafka: recruiter asked for at least 2 recent hands-on mentions"
+     ]
+    },
+    {
+     "rank": null,
+     "profile_id": "p073",
+     "name": "Sneha Reddy",
+     "title": "Software Engineer",
+     "city": "BLR",
+     "score": 1.249,
+     "uncertainty": 0.002,
+     "must_haves": {
+      "skill:java": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Software Engineer at Zensoft (2024-06 to present)",
+         "quote": "Designed and built J2EE services handling 28k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:kafka": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Software Engineer at Zensoft (2024-06 to present)",
+         "quote": "Designed and built Apache Kafka services handling 9k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": "recruiter asked for at least 2 recent hands-on mentions",
+       "p_met": 0.998
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "BLR"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "7.1"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2019-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "company_type:product": "met",
+      "skill:distributed_systems": "not_met",
+      "skill:product_engineering_experience": "not_met"
+     },
+     "rationale": "Java: Designed and built J2EE services handling 28k requests per second. Kafka: unknown (recruiter asked for at least 2 recent hands-on mentions). Location: BLR. Years: 7.1. Preferences met: product. Uncertainty low.",
+     "flags": [],
+     "to_verify": [
+      "skill:kafka: recruiter asked for at least 2 recent hands-on mentions"
+     ]
+    },
+    {
+     "rank": null,
+     "profile_id": "p158",
+     "name": "Rahul Reddy",
+     "title": "Java Developer",
+     "city": "BLR",
+     "score": 1.2472,
+     "uncertainty": 0.008,
+     "must_haves": {
+      "skill:java": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Java Developer at Velaloop (2026-04 to present)",
+         "quote": "Designed and built Java services handling 40k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.992
+      },
+      "skill:kafka": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Java Developer at Velaloop (2026-04 to present)",
+         "quote": "Designed and built Kafka Streams services handling 9k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": "recruiter asked for at least 2 recent hands-on mentions",
+       "p_met": 0.997
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "BLR"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[0].start",
+         "quote": "2020-12"
+        }
+       ],
+       "note": "using job history span 6.0",
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "company_type:product": "met",
+      "skill:distributed_systems": "not_met",
+      "skill:product_engineering_experience": "not_met"
+     },
+     "rationale": "Java: Designed and built Java services handling 40k requests per second. Kafka: unknown (recruiter asked for at least 2 recent hands-on mentions). Location: BLR. Years: 2020-12. Preferences met: product. Uncertainty low (missing_years_experience).",
+     "flags": [
+      "missing_years_experience"
+     ],
+     "to_verify": [
+      "skill:kafka: recruiter asked for at least 2 recent hands-on mentions"
+     ]
+    },
+    {
+     "rank": null,
+     "profile_id": "p226",
+     "name": "Aditya Rao",
+     "title": "Java Developer",
+     "city": "Bengaluru",
+     "score": 1.246,
+     "uncertainty": 0.013,
+     "must_haves": {
+      "skill:java": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[0].description",
+         "job": "SDE II at Kovalabs (2019-12 to 2025-02)",
+         "quote": "Led the migration of the order pipeline to core Java.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.987
+      },
+      "skill:kafka": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Java Developer at Sarvware (2026-03 to present)",
+         "quote": "Designed and built Kafka services handling 18k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": "recruiter asked for at least 2 recent hands-on mentions",
+       "p_met": 0.997
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Bengaluru"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "6.8"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2019-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {
+      "company_type:product": "met",
+      "skill:distributed_systems": "not_met",
+      "skill:product_engineering_experience": "not_met"
+     },
+     "rationale": "Java: Led the migration of the order pipeline to core Java. Kafka: unknown (recruiter asked for at least 2 recent hands-on mentions). Location: Bengaluru. Years: 6.8. Preferences met: product. Uncertainty low.",
+     "flags": [],
+     "to_verify": [
+      "skill:kafka: recruiter asked for at least 2 recent hands-on mentions"
+     ]
+    }
+   ],
+   "excluded": {
+    "count": 8,
+    "by_failed_must_have": {
+     "years": 7,
+     "skill:kafka": 3
+    },
+    "near_misses": [
+     {
+      "profile_id": "p098",
+      "failed": [
+       "years"
+      ]
+     },
+     {
+      "profile_id": "p114",
+      "failed": [
+       "years"
+      ]
+     },
+     {
+      "profile_id": "p018",
+      "failed": [
+       "years"
+      ]
+     },
+     {
+      "profile_id": "p254",
+      "failed": [
+       "years"
+      ]
+     },
+     {
+      "profile_id": "p232",
+      "failed": [
+       "skill:kafka"
+      ]
+     }
+    ]
+   },
+   "transferable": [
+    {
+     "profile_id": "p232",
+     "missing": [
+      "skill:kafka"
+     ],
+     "adjacent_evidence": {
+      "skill:kafka": [
+       {
+        "skill": "rabbitmq",
+        "source": "jobs[2].description",
+        "quote": "Designed and built RabbitMQ services handling 36k requests per second."
+       }
+      ]
+     }
+    }
+   ],
+   "rejected_by_recruiter": [
+    "p106"
+   ],
+   "counts": {
+    "qualified": 5,
+    "provisional": 11,
+    "excluded": 8
+   },
+   "stop_reason": "Target number of qualified candidates reached",
+   "must_haves": [
+    "skill:java",
+    "skill:kafka",
+    "location",
+    "years"
+   ]
+  },
+  "scenarios": null,
+  "feedback_diffs": [
+   {
+    "before": [
+     "p106",
+     "p207",
+     "p199",
+     "p201",
+     "p188"
+    ],
+    "after": [
+     "p199",
+     "p201",
+     "p188",
+     "p215",
+     "p073"
+    ],
+    "removed": [
+     "p106",
+     "p207"
+    ],
+    "added": [
+     "p215",
+     "p073"
+    ],
+    "ops": [
+     {
+      "type": "reject_candidate",
+      "profile_id": "p106",
+      "reason": "Kafka work looks shallow, only one project. Prefer people with product company backgrounds."
+     },
+     {
+      "type": "boost_preference",
+      "requirement_id": "company_type:product",
+      "weight": 2.0
+     }
+    ],
+    "needs_approval": [
+     {
+      "change_id": "chg_5a828d38",
+      "summary": "require 2 recent hands-on mentions for skill:kafka"
+     }
+    ]
+   }
+  ],
+  "saved": "outputs/shortlists/run_304e14585581.json",
+  "usage": {
+   "steps": 7,
+   "llm_calls": 3,
+   "tokens_in": 1308,
+   "tokens_out": 523,
+   "cost_usd": 0.00041,
+   "tool_calls": 28,
+   "ms": 1418.82
+  }
+ }
+}

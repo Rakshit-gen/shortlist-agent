@@ -1,0 +1,1499 @@
+{
+ "brief_id": "b4_hard",
+ "steps": [
+  {
+   "action": "start",
+   "status": "awaiting_approval",
+   "questions": [],
+   "requirements": [
+    {
+     "kind": "skill",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "firmware"
+     ],
+     "id": "skill:firmware"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "rust"
+     ],
+     "id": "skill:rust"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "iso26262"
+     ],
+     "id": "skill:iso26262"
+    },
+    {
+     "kind": "location",
+     "strength": "must",
+     "source": "brief",
+     "any_of": [
+      "pune"
+     ],
+     "id": "location"
+    },
+    {
+     "kind": "years",
+     "strength": "must",
+     "source": "brief",
+     "min": 6.0,
+     "id": "years"
+    }
+   ],
+   "inferred": [],
+   "unknowns": []
+  },
+  {
+   "action": "first_results",
+   "result": {
+    "qualified": [
+     {
+      "rank": 1,
+      "profile_id": "p071",
+      "name": "Ananya Sharma",
+      "title": "Firmware Engineer",
+      "city": "Pune",
+      "score": 1.0655,
+      "uncertainty": 0.003,
+      "must_haves": {
+       "skill:firmware": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+          "quote": "Owned the embedded C stack end to end, including on-call and capacity planning.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[2].description",
+          "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+          "quote": "Built RTOS-based firmware for battery management units.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.997
+       },
+       "skill:rust": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+          "quote": "Rewrote critical modules in Rust, cutting crashes by 10%.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "skill:iso26262": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+          "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "Senior Embedded Engineer at Quilllabs (2018-12 to 2019-05)",
+          "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Pune"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "8.3"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2018-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {},
+      "rationale": "Firmware: Owned the embedded C stack end to end, including on-call and capacity planning. Rust: Rewrote critical modules in Rust, cutting crashes by 10%. Iso26262: Developed ASIL-D software following ISO 26262 and owned the safety case work. Location: Pune. Years: 8.3. Uncertainty low.",
+      "flags": [],
+      "to_verify": []
+     }
+    ],
+    "provisional": [
+     {
+      "rank": null,
+      "profile_id": "p029",
+      "name": "Siddharth Khan",
+      "title": "Senior Firmware Engineer",
+      "city": "Pune",
+      "score": 1.0232,
+      "uncertainty": 0.127,
+      "must_haves": {
+       "skill:firmware": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[3].description",
+          "job": "Senior Firmware Engineer at Taralabs (2025-02 to present)",
+          "quote": "Wrote bare-metal firmware for ARM Cortex-M microcontrollers.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[3].description",
+          "job": "Senior Firmware Engineer at Taralabs (2025-02 to present)",
+          "quote": "Wrote and maintained core embedded C modules used by 23 teams.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.994
+       },
+       "skill:rust": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "jobs[0].description",
+          "job": "Firmware Engineer at Zentech (2014-12 to 2020-12)",
+          "quote": "Wrote and shipped production Rust for 3 device and backend components.",
+          "depth": "strong"
+         }
+        ],
+        "note": "recruiter asked for at least 1 recent hands-on mentions",
+        "p_met": 0.873
+       },
+       "skill:iso26262": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[3].description",
+          "job": "Senior Firmware Engineer at Taralabs (2025-02 to present)",
+          "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "Firmware Engineer at Zentech (2014-12 to 2020-12)",
+          "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Pune"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "12.0"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2014-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {},
+      "rationale": "Firmware: Wrote bare-metal firmware for ARM Cortex-M microcontrollers. Rust: unknown (recruiter asked for at least 1 recent hands-on mentions). Iso26262: Developed ASIL-D software following ISO 26262 and owned the safety case work. Location: Pune. Years: 12.0. Uncertainty low.",
+      "flags": [],
+      "to_verify": [
+       "skill:rust: recruiter asked for at least 1 recent hands-on mentions"
+      ]
+     },
+     {
+      "rank": null,
+      "profile_id": "p043",
+      "name": "Ravi Pillai",
+      "title": "Embedded Software Engineer",
+      "city": null,
+      "score": 0.9821,
+      "uncertainty": 0.5,
+      "must_haves": {
+       "skill:firmware": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Embedded Software Engineer at Orbilabs (2023-08 to present)",
+          "quote": "Wrote bare-metal firmware for ARM Cortex-M microcontrollers.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[2].description",
+          "job": "Embedded Software Engineer at Orbilabs (2023-08 to present)",
+          "quote": "Designed and built embedded C services handling 8k requests per second.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.997
+       },
+       "skill:rust": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Embedded Software Engineer at Orbilabs (2023-08 to present)",
+          "quote": "Rewrote critical modules in Rust, cutting crashes by 28%.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "Firmware Engineer at Zentech (2021-11 to 2023-07)",
+          "quote": "Wrote and shipped production Rust for 23 device and backend components.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "skill:iso26262": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Embedded Software Engineer at Orbilabs (2023-08 to present)",
+          "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.998
+       },
+       "location": {
+        "status": "unknown",
+        "evidence": [],
+        "note": "city missing",
+        "p_met": 0.5
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "7.0"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2019-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {},
+      "rationale": "Firmware: Wrote bare-metal firmware for ARM Cortex-M microcontrollers. Rust: Rewrote critical modules in Rust, cutting crashes by 28%. Iso26262: Developed ASIL-D software following ISO 26262 and owned the safety case work. Location: unknown (city missing). Years: 7.0. Uncertainty high (missing_city).",
+      "flags": [
+       "missing_city"
+      ],
+      "to_verify": [
+       "location: city missing"
+      ]
+     },
+     {
+      "rank": null,
+      "profile_id": "p035",
+      "name": "Karthik Chatterjee",
+      "title": "Embedded Software Engineer",
+      "city": "Pune",
+      "score": 0.8657,
+      "uncertainty": 0.999,
+      "must_haves": {
+       "skill:firmware": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Embedded Software Engineer at Quillify (2023-11 to present)",
+          "quote": "Owned the embedded C stack end to end, including on-call and capacity planning.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[2].description",
+          "job": "Embedded Software Engineer at Quillify (2023-11 to present)",
+          "quote": "Built RTOS-based firmware for battery management units.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.995
+       },
+       "skill:rust": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Embedded Software Engineer at Quillify (2023-11 to present)",
+          "quote": "Assisted senior engineers with small Rust tasks.",
+          "depth": "weak"
+         }
+        ],
+        "note": null,
+        "p_met": 0.001
+       },
+       "skill:iso26262": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Embedded Software Engineer at Quillify (2023-11 to present)",
+          "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[1].description",
+          "job": "Embedded Software Engineer at Lumoware (2019-01 to 2023-10)",
+          "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Pune"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "8.8"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2017-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {},
+      "rationale": "Firmware: Owned the embedded C stack end to end, including on-call and capacity planning. Rust: unknown. Iso26262: Developed ASIL-D software following ISO 26262 and owned the safety case work. Location: Pune. Years: 8.8. Uncertainty high.",
+      "flags": [],
+      "to_verify": [
+       "skill:rust: no clear evidence"
+      ]
+     },
+     {
+      "rank": null,
+      "profile_id": "p157",
+      "name": "Kavya Pillai",
+      "title": "Senior Embedded Engineer",
+      "city": "Pune",
+      "score": 0.8494,
+      "uncertainty": 0.999,
+      "must_haves": {
+       "skill:firmware": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior Embedded Engineer at Taraworks (2021-11 to present)",
+          "quote": "Wrote bare-metal firmware for ARM Cortex-M microcontrollers.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[2].description",
+          "job": "Senior Embedded Engineer at Taraworks (2021-11 to present)",
+          "quote": "Wrote and maintained core embedded C modules used by 7 teams.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.997
+       },
+       "skill:rust": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "jobs[2].description",
+          "job": "Senior Embedded Engineer at Taraworks (2021-11 to present)",
+          "quote": "Wrote and shipped production Rust for 31 device and backend components.",
+          "depth": "strong"
+         },
+         {
+          "source": "jobs[0].description",
+          "job": "Senior Embedded Engineer at Velatech (2019-12 to 2021-04)",
+          "quote": "Wrote and shipped production Rust for 13 device and backend components.",
+          "depth": "strong"
+         }
+        ],
+        "note": null,
+        "p_met": 0.999
+       },
+       "skill:iso26262": {
+        "status": "unknown",
+        "evidence": [
+         {
+          "source": "skills",
+          "quote": "ISO 26262"
+         }
+        ],
+        "note": null,
+        "p_met": 0.001
+       },
+       "location": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "city",
+          "quote": "Pune"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       },
+       "years": {
+        "status": "met",
+        "evidence": [
+         {
+          "source": "years_experience",
+          "quote": "6.9"
+         },
+         {
+          "source": "jobs[0].start",
+          "quote": "2019-12"
+         }
+        ],
+        "note": null,
+        "p_met": 1.0
+       }
+      },
+      "preferences": {},
+      "rationale": "Firmware: Wrote bare-metal firmware for ARM Cortex-M microcontrollers. Rust: Wrote and shipped production Rust for 31 device and backend components. Iso26262: unknown. Location: Pune. Years: 6.9. Uncertainty high.",
+      "flags": [],
+      "to_verify": [
+       "skill:iso26262: no clear evidence"
+      ]
+     }
+    ],
+    "excluded": {
+     "count": 29,
+     "by_failed_must_have": {
+      "years": 6,
+      "location": 14,
+      "skill:rust": 17,
+      "skill:iso26262": 19,
+      "skill:firmware": 14
+     },
+     "near_misses": [
+      {
+       "profile_id": "p183",
+       "failed": [
+        "years"
+       ]
+      },
+      {
+       "profile_id": "p028",
+       "failed": [
+        "location"
+       ]
+      },
+      {
+       "profile_id": "p048",
+       "failed": [
+        "skill:rust"
+       ]
+      },
+      {
+       "profile_id": "p108",
+       "failed": [
+        "skill:rust"
+       ]
+      }
+     ]
+    },
+    "transferable": [
+     {
+      "profile_id": "p048",
+      "missing": [
+       "skill:rust"
+      ],
+      "adjacent_evidence": {
+       "skill:rust": [
+        {
+         "skill": "cpp",
+         "source": "jobs[1].description",
+         "quote": "Owned the C++ stack end to end, including on-call and capacity planning."
+        }
+       ]
+      }
+     },
+     {
+      "profile_id": "p108",
+      "missing": [
+       "skill:rust"
+      ],
+      "adjacent_evidence": {
+       "skill:rust": [
+        {
+         "skill": "c",
+         "source": "jobs[2].description",
+         "quote": "Owned the embedded C stack end to end, including on-call and capacity planning."
+        }
+       ]
+      }
+     }
+    ],
+    "rejected_by_recruiter": [],
+    "counts": {
+     "qualified": 1,
+     "provisional": 4,
+     "excluded": 29
+    },
+    "stop_reason": "Enough qualified candidates found",
+    "must_haves": [
+     "skill:firmware",
+     "skill:rust",
+     "skill:iso26262",
+     "location",
+     "years"
+    ]
+   },
+   "adaptation": {
+    "id": "run_33f2f2d60dec",
+    "status": "awaiting_approval",
+    "spec": {
+     "role": "Senior embedded software engineer",
+     "requirements": [
+      {
+       "kind": "skill",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "firmware"
+       ],
+       "id": "skill:firmware"
+      },
+      {
+       "kind": "skill",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "rust"
+       ],
+       "id": "skill:rust"
+      },
+      {
+       "kind": "skill",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "iso26262"
+       ],
+       "id": "skill:iso26262"
+      },
+      {
+       "kind": "location",
+       "strength": "must",
+       "source": "brief",
+       "any_of": [
+        "pune"
+       ],
+       "id": "location"
+      },
+      {
+       "kind": "years",
+       "strength": "must",
+       "source": "brief",
+       "min": 6.0,
+       "id": "years"
+      }
+     ],
+     "inferred": [],
+     "unknowns": [],
+     "questions": [],
+     "notes": [],
+     "parser": "hybrid",
+     "unmapped": []
+    },
+    "pending_changes": [],
+    "strategy_changes": [
+     {
+      "step": 4,
+      "change": "drop_city_filter",
+      "reason": "Search without city filter to find more candidates",
+      "observed": {
+       "qualified": 1,
+       "provisional": 3,
+       "excluded": 14,
+       "last_search_new": 18
+      }
+     },
+     {
+      "step": 11,
+      "change": "expand_synonyms",
+      "reason": "Add synonyms to capture more candidates",
+      "observed": {
+       "qualified": 1,
+       "provisional": 4,
+       "excluded": 29,
+       "last_search_new": 0
+      }
+     },
+     {
+      "step": 13,
+      "change": "expand_adjacent",
+      "reason": "Need more candidates",
+      "observed": {
+       "qualified": 1,
+       "provisional": 4,
+       "excluded": 29,
+       "last_search_new": 0
+      }
+     }
+    ],
+    "searches": [
+     {
+      "query": "firmware rust iso26262 embedded software",
+      "cities": [
+       "pune"
+      ],
+      "n_results": 18,
+      "n_new": 18
+     },
+     {
+      "query": "firmware rust iso26262 embedded software",
+      "cities": null,
+      "n_results": 25,
+      "n_new": 15
+     },
+     {
+      "query": "firmware rust iso26262 embedded software c++ embedded systems",
+      "cities": null,
+      "n_results": 25,
+      "n_new": 1
+     },
+     {
+      "query": "firmware rust iso26262 embedded software c++ embedded systems c",
+      "cities": null,
+      "n_results": 25,
+      "n_new": 0
+     },
+     {
+      "query": "firmware embedded microcontroller rtos bare-metal bare metal rust iso26262 iso 26262 asil functional safety software c++ embedded systems c",
+      "cities": null,
+      "n_results": 25,
+      "n_new": 0
+     },
+     {
+      "query": "firmware embedded microcontroller rtos bare-metal bare metal rust cpp c iso26262 iso 26262 asil functional safety iec61508 software c++ embedded systems Pune",
+      "cities": null,
+      "n_results": 25,
+      "n_new": 0
+     }
+    ],
+    "stop_reason": "Enough qualified candidates found",
+    "usage": {
+     "steps": 15,
+     "llm_calls": 9,
+     "tokens_in": 4311,
+     "tokens_out": 945,
+     "cost_usd": 0.001073,
+     "tool_calls": 40,
+     "ms": 2905.13
+    },
+    "errors": []
+   }
+  },
+  {
+   "action": "compare_scenarios",
+   "scenarios": {
+    "A_strict": {
+     "qualified": 1,
+     "provisional": 4,
+     "assessed": 33,
+     "tool_calls": 37,
+     "stop_reason": "search space exhausted with 1 qualified",
+     "top": [
+      {
+       "profile_id": "p071",
+       "city": "Pune"
+      }
+     ]
+    },
+    "B_relaxed": {
+     "qualified": 5,
+     "provisional": 2,
+     "assessed": 25,
+     "tool_calls": 26,
+     "stop_reason": "12 qualified, results read",
+     "top": [
+      {
+       "profile_id": "p035",
+       "city": "Pune",
+       "passes_A": false,
+       "fails_under_A": [
+        "skill:rust"
+       ]
+      },
+      {
+       "profile_id": "p048",
+       "city": "Pune",
+       "passes_A": false,
+       "fails_under_A": [
+        "skill:rust"
+       ]
+      },
+      {
+       "profile_id": "p071",
+       "city": "Pune",
+       "passes_A": true,
+       "fails_under_A": []
+      },
+      {
+       "profile_id": "p029",
+       "city": "Pune",
+       "passes_A": false,
+       "fails_under_A": [
+        "skill:rust"
+       ]
+      },
+      {
+       "profile_id": "p108",
+       "city": "Pune",
+       "passes_A": false,
+       "fails_under_A": [
+        "skill:rust"
+       ]
+      }
+     ]
+    },
+    "relaxations": [
+     "skill:rust also accepts cpp, c",
+     "skill:iso26262 also accepts iec61508",
+     "location ['pune'] becomes a preference (relocation)"
+    ],
+    "trade_offs": "B finds 5 qualified vs 1 for A. 4 of B's picks fail A on skill:rust: expect ramp-up on the exact skill. A is safer but may not fill the role; adopting B means approving the must-have changes listed above."
+   }
+  },
+  {
+   "action": "request_must_have_change",
+   "change": "replace must:skill:rust -> must:skill:c|cpp|rust",
+   "status": "needs_approval"
+  },
+  {
+   "action": "reject_change",
+   "status": "awaiting_approval",
+   "must_haves": [
+    "skill:firmware",
+    "skill:rust",
+    "skill:iso26262",
+    "location",
+    "years"
+   ]
+  },
+  {
+   "action": "approve_shortlist",
+   "status": "approved",
+   "saved": "outputs/shortlists/run_33f2f2d60dec.json"
+  }
+ ],
+ "final": {
+  "status": "approved",
+  "result": {
+   "qualified": [
+    {
+     "rank": 1,
+     "profile_id": "p071",
+     "name": "Ananya Sharma",
+     "title": "Firmware Engineer",
+     "city": "Pune",
+     "score": 1.0655,
+     "uncertainty": 0.003,
+     "must_haves": {
+      "skill:firmware": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+         "quote": "Owned the embedded C stack end to end, including on-call and capacity planning.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[2].description",
+         "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+         "quote": "Built RTOS-based firmware for battery management units.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.997
+      },
+      "skill:rust": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+         "quote": "Rewrote critical modules in Rust, cutting crashes by 10%.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "skill:iso26262": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Firmware Engineer at Orbiloop (2021-12 to present)",
+         "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[0].description",
+         "job": "Senior Embedded Engineer at Quilllabs (2018-12 to 2019-05)",
+         "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Pune"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "8.3"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2018-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {},
+     "rationale": "Firmware: Owned the embedded C stack end to end, including on-call and capacity planning. Rust: Rewrote critical modules in Rust, cutting crashes by 10%. Iso26262: Developed ASIL-D software following ISO 26262 and owned the safety case work. Location: Pune. Years: 8.3. Uncertainty low.",
+     "flags": [],
+     "to_verify": []
+    }
+   ],
+   "provisional": [
+    {
+     "rank": null,
+     "profile_id": "p029",
+     "name": "Siddharth Khan",
+     "title": "Senior Firmware Engineer",
+     "city": "Pune",
+     "score": 1.0232,
+     "uncertainty": 0.127,
+     "must_haves": {
+      "skill:firmware": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[3].description",
+         "job": "Senior Firmware Engineer at Taralabs (2025-02 to present)",
+         "quote": "Wrote bare-metal firmware for ARM Cortex-M microcontrollers.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[3].description",
+         "job": "Senior Firmware Engineer at Taralabs (2025-02 to present)",
+         "quote": "Wrote and maintained core embedded C modules used by 23 teams.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.994
+      },
+      "skill:rust": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "jobs[0].description",
+         "job": "Firmware Engineer at Zentech (2014-12 to 2020-12)",
+         "quote": "Wrote and shipped production Rust for 3 device and backend components.",
+         "depth": "strong"
+        }
+       ],
+       "note": "recruiter asked for at least 1 recent hands-on mentions",
+       "p_met": 0.873
+      },
+      "skill:iso26262": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[3].description",
+         "job": "Senior Firmware Engineer at Taralabs (2025-02 to present)",
+         "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[0].description",
+         "job": "Firmware Engineer at Zentech (2014-12 to 2020-12)",
+         "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Pune"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "12.0"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2014-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {},
+     "rationale": "Firmware: Wrote bare-metal firmware for ARM Cortex-M microcontrollers. Rust: unknown (recruiter asked for at least 1 recent hands-on mentions). Iso26262: Developed ASIL-D software following ISO 26262 and owned the safety case work. Location: Pune. Years: 12.0. Uncertainty low.",
+     "flags": [],
+     "to_verify": [
+      "skill:rust: recruiter asked for at least 1 recent hands-on mentions"
+     ]
+    },
+    {
+     "rank": null,
+     "profile_id": "p043",
+     "name": "Ravi Pillai",
+     "title": "Embedded Software Engineer",
+     "city": null,
+     "score": 0.9821,
+     "uncertainty": 0.5,
+     "must_haves": {
+      "skill:firmware": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Embedded Software Engineer at Orbilabs (2023-08 to present)",
+         "quote": "Wrote bare-metal firmware for ARM Cortex-M microcontrollers.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[2].description",
+         "job": "Embedded Software Engineer at Orbilabs (2023-08 to present)",
+         "quote": "Designed and built embedded C services handling 8k requests per second.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.997
+      },
+      "skill:rust": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Embedded Software Engineer at Orbilabs (2023-08 to present)",
+         "quote": "Rewrote critical modules in Rust, cutting crashes by 28%.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "Firmware Engineer at Zentech (2021-11 to 2023-07)",
+         "quote": "Wrote and shipped production Rust for 23 device and backend components.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "skill:iso26262": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Embedded Software Engineer at Orbilabs (2023-08 to present)",
+         "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.998
+      },
+      "location": {
+       "status": "unknown",
+       "evidence": [],
+       "note": "city missing",
+       "p_met": 0.5
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "7.0"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2019-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {},
+     "rationale": "Firmware: Wrote bare-metal firmware for ARM Cortex-M microcontrollers. Rust: Rewrote critical modules in Rust, cutting crashes by 28%. Iso26262: Developed ASIL-D software following ISO 26262 and owned the safety case work. Location: unknown (city missing). Years: 7.0. Uncertainty high (missing_city).",
+     "flags": [
+      "missing_city"
+     ],
+     "to_verify": [
+      "location: city missing"
+     ]
+    },
+    {
+     "rank": null,
+     "profile_id": "p035",
+     "name": "Karthik Chatterjee",
+     "title": "Embedded Software Engineer",
+     "city": "Pune",
+     "score": 0.8657,
+     "uncertainty": 0.999,
+     "must_haves": {
+      "skill:firmware": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Embedded Software Engineer at Quillify (2023-11 to present)",
+         "quote": "Owned the embedded C stack end to end, including on-call and capacity planning.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[2].description",
+         "job": "Embedded Software Engineer at Quillify (2023-11 to present)",
+         "quote": "Built RTOS-based firmware for battery management units.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.995
+      },
+      "skill:rust": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Embedded Software Engineer at Quillify (2023-11 to present)",
+         "quote": "Assisted senior engineers with small Rust tasks.",
+         "depth": "weak"
+        }
+       ],
+       "note": null,
+       "p_met": 0.001
+      },
+      "skill:iso26262": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Embedded Software Engineer at Quillify (2023-11 to present)",
+         "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[1].description",
+         "job": "Embedded Software Engineer at Lumoware (2019-01 to 2023-10)",
+         "quote": "Developed ASIL-D software following ISO 26262 and owned the safety case work.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Pune"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "8.8"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2017-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {},
+     "rationale": "Firmware: Owned the embedded C stack end to end, including on-call and capacity planning. Rust: unknown. Iso26262: Developed ASIL-D software following ISO 26262 and owned the safety case work. Location: Pune. Years: 8.8. Uncertainty high.",
+     "flags": [],
+     "to_verify": [
+      "skill:rust: no clear evidence"
+     ]
+    },
+    {
+     "rank": null,
+     "profile_id": "p157",
+     "name": "Kavya Pillai",
+     "title": "Senior Embedded Engineer",
+     "city": "Pune",
+     "score": 0.8494,
+     "uncertainty": 0.999,
+     "must_haves": {
+      "skill:firmware": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Senior Embedded Engineer at Taraworks (2021-11 to present)",
+         "quote": "Wrote bare-metal firmware for ARM Cortex-M microcontrollers.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[2].description",
+         "job": "Senior Embedded Engineer at Taraworks (2021-11 to present)",
+         "quote": "Wrote and maintained core embedded C modules used by 7 teams.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.997
+      },
+      "skill:rust": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "jobs[2].description",
+         "job": "Senior Embedded Engineer at Taraworks (2021-11 to present)",
+         "quote": "Wrote and shipped production Rust for 31 device and backend components.",
+         "depth": "strong"
+        },
+        {
+         "source": "jobs[0].description",
+         "job": "Senior Embedded Engineer at Velatech (2019-12 to 2021-04)",
+         "quote": "Wrote and shipped production Rust for 13 device and backend components.",
+         "depth": "strong"
+        }
+       ],
+       "note": null,
+       "p_met": 0.999
+      },
+      "skill:iso26262": {
+       "status": "unknown",
+       "evidence": [
+        {
+         "source": "skills",
+         "quote": "ISO 26262"
+        }
+       ],
+       "note": null,
+       "p_met": 0.001
+      },
+      "location": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "city",
+         "quote": "Pune"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      },
+      "years": {
+       "status": "met",
+       "evidence": [
+        {
+         "source": "years_experience",
+         "quote": "6.9"
+        },
+        {
+         "source": "jobs[0].start",
+         "quote": "2019-12"
+        }
+       ],
+       "note": null,
+       "p_met": 1.0
+      }
+     },
+     "preferences": {},
+     "rationale": "Firmware: Wrote bare-metal firmware for ARM Cortex-M microcontrollers. Rust: Wrote and shipped production Rust for 31 device and backend components. Iso26262: unknown. Location: Pune. Years: 6.9. Uncertainty high.",
+     "flags": [],
+     "to_verify": [
+      "skill:iso26262: no clear evidence"
+     ]
+    }
+   ],
+   "excluded": {
+    "count": 29,
+    "by_failed_must_have": {
+     "years": 6,
+     "location": 14,
+     "skill:rust": 17,
+     "skill:iso26262": 19,
+     "skill:firmware": 14
+    },
+    "near_misses": [
+     {
+      "profile_id": "p183",
+      "failed": [
+       "years"
+      ]
+     },
+     {
+      "profile_id": "p028",
+      "failed": [
+       "location"
+      ]
+     },
+     {
+      "profile_id": "p048",
+      "failed": [
+       "skill:rust"
+      ]
+     },
+     {
+      "profile_id": "p108",
+      "failed": [
+       "skill:rust"
+      ]
+     }
+    ]
+   },
+   "transferable": [
+    {
+     "profile_id": "p048",
+     "missing": [
+      "skill:rust"
+     ],
+     "adjacent_evidence": {
+      "skill:rust": [
+       {
+        "skill": "cpp",
+        "source": "jobs[1].description",
+        "quote": "Owned the C++ stack end to end, including on-call and capacity planning."
+       }
+      ]
+     }
+    },
+    {
+     "profile_id": "p108",
+     "missing": [
+      "skill:rust"
+     ],
+     "adjacent_evidence": {
+      "skill:rust": [
+       {
+        "skill": "c",
+        "source": "jobs[2].description",
+        "quote": "Owned the embedded C stack end to end, including on-call and capacity planning."
+       }
+      ]
+     }
+    }
+   ],
+   "rejected_by_recruiter": [],
+   "counts": {
+    "qualified": 1,
+    "provisional": 4,
+    "excluded": 29
+   },
+   "stop_reason": "search space exhausted with 1 qualified",
+   "must_haves": [
+    "skill:firmware",
+    "skill:rust",
+    "skill:iso26262",
+    "location",
+    "years"
+   ]
+  },
+  "scenarios": {
+   "A_strict": {
+    "qualified": 1,
+    "provisional": 4,
+    "assessed": 33,
+    "tool_calls": 37,
+    "stop_reason": "search space exhausted with 1 qualified",
+    "top": [
+     {
+      "profile_id": "p071",
+      "city": "Pune"
+     }
+    ]
+   },
+   "B_relaxed": {
+    "qualified": 5,
+    "provisional": 2,
+    "assessed": 25,
+    "tool_calls": 26,
+    "stop_reason": "12 qualified, results read",
+    "top": [
+     {
+      "profile_id": "p035",
+      "city": "Pune",
+      "passes_A": false,
+      "fails_under_A": [
+       "skill:rust"
+      ]
+     },
+     {
+      "profile_id": "p048",
+      "city": "Pune",
+      "passes_A": false,
+      "fails_under_A": [
+       "skill:rust"
+      ]
+     },
+     {
+      "profile_id": "p071",
+      "city": "Pune",
+      "passes_A": true,
+      "fails_under_A": []
+     },
+     {
+      "profile_id": "p029",
+      "city": "Pune",
+      "passes_A": false,
+      "fails_under_A": [
+       "skill:rust"
+      ]
+     },
+     {
+      "profile_id": "p108",
+      "city": "Pune",
+      "passes_A": false,
+      "fails_under_A": [
+       "skill:rust"
+      ]
+     }
+    ]
+   },
+   "relaxations": [
+    "skill:rust also accepts cpp, c",
+    "skill:iso26262 also accepts iec61508",
+    "location ['pune'] becomes a preference (relocation)"
+   ],
+   "trade_offs": "B finds 5 qualified vs 1 for A. 4 of B's picks fail A on skill:rust: expect ramp-up on the exact skill. A is safer but may not fill the role; adopting B means approving the must-have changes listed above."
+  },
+  "feedback_diffs": [
+   {
+    "before": [
+     "p071"
+    ],
+    "after": [
+     "p071"
+    ],
+    "removed": [],
+    "added": [],
+    "ops": [],
+    "needs_approval": [
+     {
+      "change_id": "chg_f0554139",
+      "summary": "replace must:skill:rust -> must:skill:c|cpp|rust"
+     }
+    ]
+   }
+  ],
+  "saved": "outputs/shortlists/run_33f2f2d60dec.json",
+  "usage": {
+   "steps": 17,
+   "llm_calls": 9,
+   "tokens_in": 4311,
+   "tokens_out": 945,
+   "cost_usd": 0.001073,
+   "tool_calls": 105,
+   "ms": 2955.58
+  }
+ }
+}

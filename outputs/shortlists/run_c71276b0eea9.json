@@ -1,0 +1,516 @@
+{
+ "run_id": "run_c71276b0eea9",
+ "brief": "We need a strong data person to help our growth team make better decisions. Should be senior-ish and good with numbers.",
+ "requirements": [
+  {
+   "kind": "skill",
+   "strength": "must",
+   "source": "clarification",
+   "any_of": [
+    "sql"
+   ],
+   "id": "skill:sql"
+  },
+  {
+   "kind": "skill",
+   "strength": "must",
+   "source": "clarification",
+   "any_of": [
+    "python"
+   ],
+   "id": "skill:python"
+  },
+  {
+   "kind": "skill",
+   "strength": "must",
+   "source": "clarification",
+   "any_of": [
+    "ab_testing"
+   ],
+   "id": "skill:ab_testing"
+  },
+  {
+   "kind": "skill",
+   "strength": "prefer",
+   "source": "clarification",
+   "any_of": [
+    "tableau"
+   ],
+   "id": "skill:tableau"
+  },
+  {
+   "kind": "location",
+   "strength": "must",
+   "source": "clarification",
+   "any_of": [
+    "bengaluru",
+    "remote"
+   ],
+   "id": "location"
+  },
+  {
+   "kind": "years",
+   "strength": "must",
+   "source": "clarification",
+   "min": 3.0,
+   "id": "years"
+  }
+ ],
+ "shortlist": [
+  {
+   "rank": 1,
+   "profile_id": "p062",
+   "name": "Grace Iyer",
+   "title": "Data Analyst",
+   "city": "Remote (India)",
+   "score": 1.6819,
+   "uncertainty": 0.003,
+   "must_haves": {
+    "skill:sql": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Data Analyst at Lumoware (2025-07 to present)",
+       "quote": "Designed and built BigQuery services handling 30k requests per second.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.997
+    },
+    "skill:python": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Data Analyst at Lumoware (2025-07 to present)",
+       "quote": "Wrote and maintained core Python (pandas) modules used by 23 teams.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Data Analyst at Quillworks (2021-12 to 2025-03)",
+       "quote": "Owned the Python (pandas) stack end to end, including on-call and capacity planning.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "skill:ab_testing": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Data Analyst at Lumoware (2025-07 to present)",
+       "quote": "Designed and analysed A/B tests for checkout and onboarding flows.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Data Analyst at Quillworks (2021-12 to 2025-03)",
+       "quote": "Designed and analysed A/B tests for checkout and onboarding flows.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "Remote (India)"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "5.1"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2021-12"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    }
+   },
+   "preferences": {
+    "skill:tableau": "met"
+   },
+   "rationale": "Sql: Designed and built BigQuery services handling 30k requests per second. Python: Wrote and maintained core Python (pandas) modules used by 23 teams. Ab_testing: Designed and analysed A/B tests for checkout and onboarding flows. Location: Remote (India). Years: 5.1. Preferences met: tableau. Uncertainty low.",
+   "flags": [],
+   "to_verify": []
+  },
+  {
+   "rank": 2,
+   "profile_id": "p145",
+   "name": "Kavya Patel",
+   "title": "Business Analyst",
+   "city": "Bengaluru",
+   "score": 1.6655,
+   "uncertainty": 0.002,
+   "must_haves": {
+    "skill:sql": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[1].description",
+       "job": "Business Analyst at Kovaworks (2024-09 to present)",
+       "quote": "Designed and built SQL services handling 16k requests per second.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "skill:python": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[1].description",
+       "job": "Business Analyst at Kovaworks (2024-09 to present)",
+       "quote": "Owned the Python stack end to end, including on-call and capacity planning.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "skill:ab_testing": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[1].description",
+       "job": "Business Analyst at Kovaworks (2024-09 to present)",
+       "quote": "Designed and analysed A/B tests for checkout and onboarding flows.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Data Analyst at Sarvbyte (2023-06 to 2024-08)",
+       "quote": "Designed and analysed A/B tests for checkout and onboarding flows.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "Bengaluru"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "3.4"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2023-06"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    }
+   },
+   "preferences": {
+    "skill:tableau": "met"
+   },
+   "rationale": "Sql: Designed and built SQL services handling 16k requests per second. Python: Owned the Python stack end to end, including on-call and capacity planning. Ab_testing: Designed and analysed A/B tests for checkout and onboarding flows. Location: Bengaluru. Years: 3.4. Preferences met: tableau. Uncertainty low.",
+   "flags": [],
+   "to_verify": []
+  },
+  {
+   "rank": 3,
+   "profile_id": "p038",
+   "name": "Farhan Bhat",
+   "title": "Senior Analyst",
+   "city": "BLR",
+   "score": 1.6488,
+   "uncertainty": 0.002,
+   "must_haves": {
+    "skill:sql": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Senior Analyst at Velaify (2023-01 to present)",
+       "quote": "Led the migration of the order pipeline to PostgreSQL.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "skill:python": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Senior Analyst at Velaify (2023-01 to present)",
+       "quote": "Designed and built Python (pandas) services handling 9k requests per second.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Analyst at Nimbuware (2019-12 to 2020-09)",
+       "quote": "Owned the Python (pandas) stack end to end, including on-call and capacity planning.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "skill:ab_testing": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Senior Analyst at Velaify (2023-01 to present)",
+       "quote": "Designed and analysed A/B tests for checkout and onboarding flows.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "BLR"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "7.1"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2019-12"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    }
+   },
+   "preferences": {
+    "skill:tableau": "met"
+   },
+   "rationale": "Sql: Led the migration of the order pipeline to PostgreSQL. Python: Designed and built Python (pandas) services handling 9k requests per second. Ab_testing: Designed and analysed A/B tests for checkout and onboarding flows. Location: BLR. Years: 7.1. Preferences met: tableau. Uncertainty low.",
+   "flags": [],
+   "to_verify": []
+  },
+  {
+   "rank": 4,
+   "profile_id": "p185",
+   "name": "Grace Nair",
+   "title": "Analyst",
+   "city": "Bangalore",
+   "score": 1.0821,
+   "uncertainty": 0.002,
+   "must_haves": {
+    "skill:sql": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[1].description",
+       "job": "Analyst at Zenlabs (2024-09 to present)",
+       "quote": "Implemented and tuned BigQuery components running in production.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Analyst at Quillworks (2022-12 to 2024-08)",
+       "quote": "Wrote and maintained core BigQuery modules used by 5 teams.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "skill:python": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[1].description",
+       "job": "Analyst at Zenlabs (2024-09 to present)",
+       "quote": "Wrote and maintained core Python modules used by 9 teams.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "skill:ab_testing": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[1].description",
+       "job": "Analyst at Zenlabs (2024-09 to present)",
+       "quote": "Designed and analysed A/B tests for checkout and onboarding flows.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[0].description",
+       "job": "Analyst at Quillworks (2022-12 to 2024-08)",
+       "quote": "Designed and analysed A/B tests for checkout and onboarding flows.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.998
+    },
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "Bangalore"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "4.0"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2022-12"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    }
+   },
+   "preferences": {
+    "skill:tableau": "not_met"
+   },
+   "rationale": "Sql: Implemented and tuned BigQuery components running in production. Python: Wrote and maintained core Python modules used by 9 teams. Ab_testing: Designed and analysed A/B tests for checkout and onboarding flows. Location: Bangalore. Years: 4.0. Uncertainty low (prompt_injection_removed).",
+   "flags": [
+    "prompt_injection_removed"
+   ],
+   "to_verify": []
+  },
+  {
+   "rank": 5,
+   "profile_id": "p020",
+   "name": "Rohan Chatterjee",
+   "title": "Senior Data Scientist",
+   "city": "BLR",
+   "score": 1.0494,
+   "uncertainty": 0.001,
+   "must_haves": {
+    "skill:sql": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Senior Data Scientist at Quillbyte (2019-07 to present)",
+       "quote": "Implemented and tuned PostgreSQL components running in production.",
+       "depth": "strong"
+      },
+      {
+       "source": "jobs[1].description",
+       "job": "Data Scientist at Kovatrix (2018-06 to 2019-06)",
+       "quote": "Wrote and maintained core SQL modules used by 19 teams.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.999
+    },
+    "skill:python": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Senior Data Scientist at Quillbyte (2019-07 to present)",
+       "quote": "Wrote and maintained core Python (pandas) modules used by 2 teams.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.999
+    },
+    "skill:ab_testing": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "jobs[2].description",
+       "job": "Senior Data Scientist at Quillbyte (2019-07 to present)",
+       "quote": "Designed and analysed A/B tests for checkout and onboarding flows.",
+       "depth": "strong"
+      }
+     ],
+     "note": null,
+     "p_met": 0.999
+    },
+    "location": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "city",
+       "quote": "BLR"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    },
+    "years": {
+     "status": "met",
+     "evidence": [
+      {
+       "source": "years_experience",
+       "quote": "9.4"
+      },
+      {
+       "source": "jobs[0].start",
+       "quote": "2017-05"
+      }
+     ],
+     "note": null,
+     "p_met": 1.0
+    }
+   },
+   "preferences": {
+    "skill:tableau": "not_met"
+   },
+   "rationale": "Sql: Implemented and tuned PostgreSQL components running in production. Python: Wrote and maintained core Python (pandas) modules used by 2 teams. Ab_testing: Designed and analysed A/B tests for checkout and onboarding flows. Location: BLR. Years: 9.4. Uncertainty low.",
+   "flags": [],
+   "to_verify": []
+  }
+ ],
+ "approved_at": "2026-12-05T13:44:17"
+}

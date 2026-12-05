@@ -1,0 +1,818 @@
+{
+ "run_id": "run_b00afa52024f",
+ "usage": {
+  "steps": 14,
+  "llm_calls": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0.0,
+  "tool_calls": 102,
+  "ms": 63.18
+ },
+ "events": [
+  {
+   "seq": 0,
+   "ts": 1796457588.654,
+   "step": 0,
+   "type": "decision",
+   "name": "parse_brief",
+   "input": null,
+   "output": {
+    "parser": "rules",
+    "requirements": [
+     "must:skill:firmware",
+     "must:skill:rust",
+     "must:skill:iso26262",
+     "must:location",
+     "must:years"
+    ],
+    "questions": []
+   },
+   "ms": 0.42
+  },
+  {
+   "seq": 1,
+   "ts": 1796457588.654,
+   "step": 1,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "first search: must-have skills, city filter on",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 2,
+   "ts": 1796457588.654,
+   "step": 1,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "firmware rust iso26262 embedded software",
+    "cities": [
+     "pune"
+    ],
+    "limit": 25
+   },
+   "output": "18 results",
+   "ms": 0.39,
+   "attempt": 1
+  },
+  {
+   "seq": 3,
+   "ts": 1796457588.654,
+   "step": 2,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "18 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 4,
+   "ts": 1796457588.654,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p183"
+   },
+   "output": "p183",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 5,
+   "ts": 1796457588.655,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p035"
+   },
+   "output": "p035",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 6,
+   "ts": 1796457588.655,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p029"
+   },
+   "output": "p029",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 7,
+   "ts": 1796457588.656,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p071"
+   },
+   "output": "p071",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 8,
+   "ts": 1796457588.656,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p157"
+   },
+   "output": "p157",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 9,
+   "ts": 1796457588.656,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p206"
+   },
+   "output": "p206",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 10,
+   "ts": 1796457588.657,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p048"
+   },
+   "output": "p048",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 11,
+   "ts": 1796457588.657,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p108"
+   },
+   "output": "p108",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 12,
+   "ts": 1796457588.657,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p166"
+   },
+   "output": "p166",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 13,
+   "ts": 1796457588.658,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p133"
+   },
+   "output": "p133",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 14,
+   "ts": 1796457588.658,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p074"
+   },
+   "output": "p074",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 15,
+   "ts": 1796457588.658,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p003"
+   },
+   "output": "p003",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 16,
+   "ts": 1796457588.658,
+   "step": 2,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 12,
+    "new_qualified": 1,
+    "qualified": 1,
+    "provisional": 3,
+    "excluded": 8
+   },
+   "ms": null
+  },
+  {
+   "seq": 17,
+   "ts": 1796457588.658,
+   "step": 3,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "6 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 18,
+   "ts": 1796457588.658,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p022"
+   },
+   "output": "p022",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 19,
+   "ts": 1796457588.659,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p229"
+   },
+   "output": "p229",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 20,
+   "ts": 1796457588.659,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p068"
+   },
+   "output": "p068",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 21,
+   "ts": 1796457588.659,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p044"
+   },
+   "output": "p044",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 22,
+   "ts": 1796457588.659,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p024"
+   },
+   "output": "p024",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 23,
+   "ts": 1796457588.66,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p228"
+   },
+   "output": "p228",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 24,
+   "ts": 1796457588.66,
+   "step": 3,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 6,
+    "new_qualified": 0,
+    "qualified": 1,
+    "provisional": 3,
+    "excluded": 14
+   },
+   "ms": null
+  },
+  {
+   "seq": 25,
+   "ts": 1796457588.66,
+   "step": 4,
+   "type": "decision",
+   "name": "expand_synonyms",
+   "input": null,
+   "output": "only 1 qualified; try other names for the skills",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 26,
+   "ts": 1796457588.66,
+   "step": 5,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 27,
+   "ts": 1796457588.66,
+   "step": 5,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "firmware embedded microcontroller rtos bare-metal bare metal rust iso26262 iso 26262 asil functional safety software",
+    "cities": [
+     "pune"
+    ],
+    "limit": 25
+   },
+   "output": "18 results",
+   "ms": 0.32,
+   "attempt": 1
+  },
+  {
+   "seq": 28,
+   "ts": 1796457588.66,
+   "step": 6,
+   "type": "decision",
+   "name": "drop_city_filter",
+   "input": null,
+   "output": "only 1 qualified; city filter may hide profiles with missing or variant city",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 29,
+   "ts": 1796457588.66,
+   "step": 7,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 30,
+   "ts": 1796457588.661,
+   "step": 7,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "firmware embedded microcontroller rtos bare-metal bare metal rust iso26262 iso 26262 asil functional safety software",
+    "cities": null,
+    "limit": 25
+   },
+   "output": "25 results",
+   "ms": 0.41,
+   "attempt": 1
+  },
+  {
+   "seq": 31,
+   "ts": 1796457588.661,
+   "step": 8,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "15 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 32,
+   "ts": 1796457588.661,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p028"
+   },
+   "output": "p028",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 33,
+   "ts": 1796457588.661,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p256"
+   },
+   "output": "p256",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 34,
+   "ts": 1796457588.662,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p043"
+   },
+   "output": "p043",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 35,
+   "ts": 1796457588.662,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p147"
+   },
+   "output": "p147",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 36,
+   "ts": 1796457588.662,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p195"
+   },
+   "output": "p195",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 37,
+   "ts": 1796457588.663,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p078"
+   },
+   "output": "p078",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 38,
+   "ts": 1796457588.663,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p120"
+   },
+   "output": "p120",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 39,
+   "ts": 1796457588.664,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p176"
+   },
+   "output": "p176",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 40,
+   "ts": 1796457588.664,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p200"
+   },
+   "output": "p200",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 41,
+   "ts": 1796457588.664,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p233"
+   },
+   "output": "p233",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 42,
+   "ts": 1796457588.665,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p016"
+   },
+   "output": "p016",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 43,
+   "ts": 1796457588.665,
+   "step": 8,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p190"
+   },
+   "output": "p190",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 44,
+   "ts": 1796457588.665,
+   "step": 8,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 12,
+    "new_qualified": 0,
+    "qualified": 1,
+    "provisional": 4,
+    "excluded": 25
+   },
+   "ms": null
+  },
+  {
+   "seq": 45,
+   "ts": 1796457588.665,
+   "step": 9,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "3 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 46,
+   "ts": 1796457588.665,
+   "step": 9,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p027"
+   },
+   "output": "p027",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 47,
+   "ts": 1796457588.665,
+   "step": 9,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p169"
+   },
+   "output": "p169",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 48,
+   "ts": 1796457588.666,
+   "step": 9,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p159"
+   },
+   "output": "p159",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 49,
+   "ts": 1796457588.666,
+   "step": 9,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 3,
+    "new_qualified": 0,
+    "qualified": 1,
+    "provisional": 4,
+    "excluded": 28
+   },
+   "ms": null
+  },
+  {
+   "seq": 50,
+   "ts": 1796457588.666,
+   "step": 10,
+   "type": "decision",
+   "name": "expand_adjacent",
+   "input": null,
+   "output": "only 1 qualified; look for adjacent skills to report as transferable",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 51,
+   "ts": 1796457588.666,
+   "step": 11,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 52,
+   "ts": 1796457588.666,
+   "step": 11,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "firmware embedded microcontroller rtos bare-metal bare metal rust cpp c iso26262 iso 26262 asil functional safety iec61508 software",
+    "cities": null,
+    "limit": 25
+   },
+   "output": "25 results",
+   "ms": 0.43,
+   "attempt": 1
+  },
+  {
+   "seq": 53,
+   "ts": 1796457588.666,
+   "step": 12,
+   "type": "decision",
+   "name": "stop",
+   "input": null,
+   "output": "search space exhausted with 1 qualified",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 54,
+   "ts": 1796457588.711,
+   "step": 12,
+   "type": "decision",
+   "name": "compare_scenarios",
+   "input": null,
+   "output": {
+    "A_strict": 1,
+    "B_relaxed": 5
+   },
+   "ms": null
+  },
+  {
+   "seq": 55,
+   "ts": 1796457588.719,
+   "step": 12,
+   "type": "human",
+   "name": "feedback",
+   "input": [],
+   "output": [],
+   "ms": null
+  },
+  {
+   "seq": 56,
+   "ts": 1796457588.737,
+   "step": 12,
+   "type": "human",
+   "name": "reject_change",
+   "input": "chg_8877596c",
+   "output": "replace must:skill:rust -> must:skill:c|cpp|rust",
+   "ms": null
+  },
+  {
+   "seq": 57,
+   "ts": 1796457588.748,
+   "step": 13,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 58,
+   "ts": 1796457588.749,
+   "step": 13,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "firmware embedded microcontroller rtos bare-metal bare metal rust cpp c iso26262 iso 26262 asil functional safety iec61508 software",
+    "cities": null,
+    "limit": 25
+   },
+   "output": "25 results",
+   "ms": 0.64,
+   "attempt": 1
+  },
+  {
+   "seq": 59,
+   "ts": 1796457588.749,
+   "step": 14,
+   "type": "decision",
+   "name": "stop",
+   "input": null,
+   "output": "search space exhausted with 1 qualified",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 60,
+   "ts": 1796457588.758,
+   "step": 14,
+   "type": "human",
+   "name": "approve_shortlist",
+   "input": "scripted-recruiter",
+   "output": null,
+   "ms": null
+  },
+  {
+   "seq": 61,
+   "ts": 1796457588.764,
+   "step": 14,
+   "type": "tool_call",
+   "name": "save_shortlist",
+   "input": {
+    "run_id": "run_b00afa52024f"
+   },
+   "output": {
+    "saved": "outputs/shortlists/run_b00afa52024f.json"
+   },
+   "ms": 2.0,
+   "attempt": 1
+  }
+ ]
+}

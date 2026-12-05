@@ -1,0 +1,943 @@
+{
+ "run_id": "run_afb043decc85",
+ "usage": {
+  "steps": 14,
+  "llm_calls": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "cost_usd": 0.0,
+  "tool_calls": 48,
+  "ms": 52.05
+ },
+ "events": [
+  {
+   "seq": 0,
+   "ts": 1796457588.543,
+   "step": 0,
+   "type": "decision",
+   "name": "parse_brief",
+   "input": null,
+   "output": {
+    "parser": "rules",
+    "requirements": [
+     "must:skill:production_ml",
+     "must:skill:python",
+     "must:skill:aws|gcp",
+     "prefer:skill:recommender",
+     "must:location",
+     "must:years",
+     "must:leadership",
+     "must:exclusion:research_only"
+    ],
+    "questions": []
+   },
+   "ms": 1.1
+  },
+  {
+   "seq": 1,
+   "ts": 1796457588.543,
+   "step": 1,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "first search: must-have skills, city filter on",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 2,
+   "ts": 1796457588.544,
+   "step": 1,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "production ml python aws gcp ml",
+    "cities": [
+     "hyderabad",
+     "remote"
+    ],
+    "limit": 25
+   },
+   "output": "25 results",
+   "ms": 0.45,
+   "attempt": 1
+  },
+  {
+   "seq": 3,
+   "ts": 1796457588.544,
+   "step": 2,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "25 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 4,
+   "ts": 1796457588.544,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p131"
+   },
+   "output": "p131",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 5,
+   "ts": 1796457588.545,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p246"
+   },
+   "output": "p246",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 6,
+   "ts": 1796457588.545,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p238"
+   },
+   "output": "p238",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 7,
+   "ts": 1796457588.546,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p163"
+   },
+   "output": "p163",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 8,
+   "ts": 1796457588.547,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p173"
+   },
+   "output": "p173",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 9,
+   "ts": 1796457588.547,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p056"
+   },
+   "output": "p056",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 10,
+   "ts": 1796457588.548,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p129"
+   },
+   "output": "p129",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 11,
+   "ts": 1796457588.548,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p014"
+   },
+   "output": "p014",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 12,
+   "ts": 1796457588.549,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p134"
+   },
+   "output": "p134",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 13,
+   "ts": 1796457588.549,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p015"
+   },
+   "output": "p015",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 14,
+   "ts": 1796457588.55,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p080"
+   },
+   "output": "p080",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 15,
+   "ts": 1796457588.551,
+   "step": 2,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p248"
+   },
+   "output": "p248",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 16,
+   "ts": 1796457588.552,
+   "step": 2,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 12,
+    "new_qualified": 4,
+    "qualified": 4,
+    "provisional": 2,
+    "excluded": 6
+   },
+   "ms": null
+  },
+  {
+   "seq": 17,
+   "ts": 1796457588.552,
+   "step": 3,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "13 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 18,
+   "ts": 1796457588.552,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p124"
+   },
+   "output": "p124",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 19,
+   "ts": 1796457588.552,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p152"
+   },
+   "output": "p152",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 20,
+   "ts": 1796457588.553,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p251"
+   },
+   "output": "p251",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 21,
+   "ts": 1796457588.553,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p194"
+   },
+   "output": "p194",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 22,
+   "ts": 1796457588.554,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p241"
+   },
+   "output": "p241",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 23,
+   "ts": 1796457588.554,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p187"
+   },
+   "output": "p187",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 24,
+   "ts": 1796457588.555,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p178"
+   },
+   "output": "p178",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 25,
+   "ts": 1796457588.555,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p186"
+   },
+   "output": "p186",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 26,
+   "ts": 1796457588.555,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p118"
+   },
+   "output": "p118",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 27,
+   "ts": 1796457588.556,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p026"
+   },
+   "output": "p026",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 28,
+   "ts": 1796457588.556,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p209"
+   },
+   "output": "p209",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 29,
+   "ts": 1796457588.556,
+   "step": 3,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p172"
+   },
+   "output": "p172",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 30,
+   "ts": 1796457588.557,
+   "step": 3,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 12,
+    "new_qualified": 0,
+    "qualified": 4,
+    "provisional": 3,
+    "excluded": 17
+   },
+   "ms": null
+  },
+  {
+   "seq": 31,
+   "ts": 1796457588.557,
+   "step": 4,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "1 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 32,
+   "ts": 1796457588.557,
+   "step": 4,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p005"
+   },
+   "output": "p005",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 33,
+   "ts": 1796457588.557,
+   "step": 4,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 1,
+    "new_qualified": 0,
+    "qualified": 4,
+    "provisional": 3,
+    "excluded": 18
+   },
+   "ms": null
+  },
+  {
+   "seq": 34,
+   "ts": 1796457588.557,
+   "step": 5,
+   "type": "decision",
+   "name": "expand_synonyms",
+   "input": null,
+   "output": "only 4 qualified; try other names for the skills",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 35,
+   "ts": 1796457588.557,
+   "step": 6,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 36,
+   "ts": 1796457588.558,
+   "step": 6,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "production ml model serving ml in production python pandas django flask fastapi aws amazon web services ec2 s3 sagemaker gcp google cloud vertex ai ml",
+    "cities": [
+     "hyderabad",
+     "remote"
+    ],
+    "limit": 25
+   },
+   "output": "25 results",
+   "ms": 0.51,
+   "attempt": 1
+  },
+  {
+   "seq": 37,
+   "ts": 1796457588.558,
+   "step": 7,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "6 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 38,
+   "ts": 1796457588.558,
+   "step": 7,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p053"
+   },
+   "output": "p053",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 39,
+   "ts": 1796457588.558,
+   "step": 7,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p184"
+   },
+   "output": "p184",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 40,
+   "ts": 1796457588.559,
+   "step": 7,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p164"
+   },
+   "output": "p164",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 41,
+   "ts": 1796457588.559,
+   "step": 7,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p249"
+   },
+   "output": "p249",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 42,
+   "ts": 1796457588.559,
+   "step": 7,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p046"
+   },
+   "output": "p046",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 43,
+   "ts": 1796457588.56,
+   "step": 7,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p221"
+   },
+   "output": "p221",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 44,
+   "ts": 1796457588.561,
+   "step": 7,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 6,
+    "new_qualified": 0,
+    "qualified": 4,
+    "provisional": 3,
+    "excluded": 24
+   },
+   "ms": null
+  },
+  {
+   "seq": 45,
+   "ts": 1796457588.561,
+   "step": 8,
+   "type": "decision",
+   "name": "drop_city_filter",
+   "input": null,
+   "output": "only 4 qualified; city filter may hide profiles with missing or variant city",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 46,
+   "ts": 1796457588.561,
+   "step": 9,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 47,
+   "ts": 1796457588.561,
+   "step": 9,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "production ml model serving ml in production python pandas django flask fastapi aws amazon web services ec2 s3 sagemaker gcp google cloud vertex ai ml",
+    "cities": null,
+    "limit": 25
+   },
+   "output": "25 results",
+   "ms": 0.78,
+   "attempt": 1
+  },
+  {
+   "seq": 48,
+   "ts": 1796457588.561,
+   "step": 10,
+   "type": "decision",
+   "name": "assess",
+   "input": null,
+   "output": "12 unread results",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 49,
+   "ts": 1796457588.561,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p139"
+   },
+   "output": "p139",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 50,
+   "ts": 1796457588.562,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p140"
+   },
+   "output": "p140",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 51,
+   "ts": 1796457588.563,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p211"
+   },
+   "output": "p211",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 52,
+   "ts": 1796457588.563,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p193"
+   },
+   "output": "p193",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 53,
+   "ts": 1796457588.564,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p113"
+   },
+   "output": "p113",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 54,
+   "ts": 1796457588.564,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p189"
+   },
+   "output": "p189",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 55,
+   "ts": 1796457588.565,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p107"
+   },
+   "output": "p107",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 56,
+   "ts": 1796457588.566,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p143"
+   },
+   "output": "p143",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 57,
+   "ts": 1796457588.566,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p089"
+   },
+   "output": "p089",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 58,
+   "ts": 1796457588.567,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p017"
+   },
+   "output": "p017",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 59,
+   "ts": 1796457588.567,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p213"
+   },
+   "output": "p213",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 60,
+   "ts": 1796457588.567,
+   "step": 10,
+   "type": "tool_call",
+   "name": "read_profile",
+   "input": {
+    "profile_id": "p259"
+   },
+   "output": "p259",
+   "ms": 0.0,
+   "attempt": 1
+  },
+  {
+   "seq": 61,
+   "ts": 1796457588.568,
+   "step": 10,
+   "type": "observation",
+   "name": "batch_result",
+   "input": null,
+   "output": {
+    "read": 12,
+    "new_qualified": 0,
+    "qualified": 4,
+    "provisional": 3,
+    "excluded": 36
+   },
+   "ms": null
+  },
+  {
+   "seq": 62,
+   "ts": 1796457588.568,
+   "step": 11,
+   "type": "decision",
+   "name": "expand_adjacent",
+   "input": null,
+   "output": "only 4 qualified; look for adjacent skills to report as transferable",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 63,
+   "ts": 1796457588.568,
+   "step": 12,
+   "type": "decision",
+   "name": "search",
+   "input": null,
+   "output": "strategy changed, search again",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 64,
+   "ts": 1796457588.569,
+   "step": 12,
+   "type": "tool_call",
+   "name": "search_profiles",
+   "input": {
+    "query": "production ml model serving ml in production machine learning python pandas django flask fastapi aws amazon web services ec2 s3 sagemaker gcp azure google cloud vertex ai ml",
+    "cities": null,
+    "limit": 25
+   },
+   "output": "25 results",
+   "ms": 0.88,
+   "attempt": 1
+  },
+  {
+   "seq": 65,
+   "ts": 1796457588.569,
+   "step": 13,
+   "type": "decision",
+   "name": "stop",
+   "input": null,
+   "output": "search space exhausted with 4 qualified",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 66,
+   "ts": 1796457588.589,
+   "step": 13,
+   "type": "human",
+   "name": "feedback",
+   "input": [
+    {
+     "type": "boost_preference",
+     "requirement_id": "skill:recommender",
+     "weight": 2.0
+    }
+   ],
+   "output": [
+    {
+     "type": "boost_preference",
+     "requirement_id": "skill:recommender",
+     "weight": 2.0
+    }
+   ],
+   "ms": null
+  },
+  {
+   "seq": 67,
+   "ts": 1796457588.611,
+   "step": 14,
+   "type": "decision",
+   "name": "stop",
+   "input": null,
+   "output": "search space exhausted with 4 qualified",
+   "ms": null,
+   "policy": "rules"
+  },
+  {
+   "seq": 68,
+   "ts": 1796457588.621,
+   "step": 14,
+   "type": "human",
+   "name": "approve_shortlist",
+   "input": "scripted-recruiter",
+   "output": null,
+   "ms": null
+  },
+  {
+   "seq": 69,
+   "ts": 1796457588.629,
+   "step": 14,
+   "type": "tool_call",
+   "name": "save_shortlist",
+   "input": {
+    "run_id": "run_afb043decc85"
+   },
+   "output": {
+    "saved": "outputs/shortlists/run_afb043decc85.json"
+   },
+   "ms": 3.04,
+   "attempt": 1
+  }
+ ]
+}
