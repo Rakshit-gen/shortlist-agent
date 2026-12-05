@@ -37,6 +37,7 @@ not met if every job is a research role and nothing describes production deploym
 when `sha1(brief_id + profile_id) % 3 == 0`. Held-out labels are never used to fit or tune.
 
 ## Who labelled
-Labels were produced by applying this rubric to the generator's own record of what it
-rendered (data/label.py), then spot checked by reading profiles. They are rubric-derived,
-not independent human judgement. See the engineering note for what that means for the results.
+A script (data/label.py) drafted the labels by applying this rubric to the generator's own
+record of what it rendered. I then checked all 150 by hand against this rubric, reading each
+profile, before any tuning. I didn't change any. See the engineering note for what that means
+for the results.

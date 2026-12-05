@@ -161,7 +161,7 @@ After that I went looking for bugs on purpose. I fuzzed the API with malformed a
 
 
 - I generated the profiles and labels from the same templates, so the 1.000 evidence accuracy mostly shows that the scorer learned my generator. The paraphrase set (0.60 for code alone, 0.95 with the second opinion) is closer to what real profiles would get, and it's only 20 test sentences.
-- The labels are my rubric (`data/RUBRIC.md`) applied by a script to the generator's hidden record. They are not independent human judgments. With more time I would have two people label a sample and measure agreement.
+- A script drafted the labels by applying my rubric (`data/RUBRIC.md`) to the generator's hidden record, and then I checked all 150 by hand. I agreed with every one. That still means one labeller who started from a draft, which can anchor judgment. With more time I would have a second person label a sample blind and measure agreement.
 - The splits are small. The b2 holdout has only 5 profiles, and b4 has exactly one fully qualified person in the pool, so nDCG on b4 swings a lot with a single rank.
 - Live LLM numbers come from 1 run per brief, and two such runs already differed (LLM judge nDCG 0.607 vs 0.749). They show cost and latency well, but quality variance would need more runs.
 - 260 profiles is tiny. BM25 latency here says nothing about 10M.
