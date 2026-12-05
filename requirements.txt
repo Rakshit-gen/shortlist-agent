@@ -1,0 +1,8 @@
+mcp>=2.3,<3
+fastapi>=0.165,<1
+uvicorn>=0.55,<1
+httpx>=0.29,<1
+openai>=3.65,<4
+scikit-learn>=1.9,<2
+numpy>=2.5,<3
+pytest>=9.2,<10
