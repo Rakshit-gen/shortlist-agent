@@ -1,0 +1,26 @@
+{
+ "dev": {
+  "split": "dev",
+  "cases": 20,
+  "accuracy": 1.0,
+  "false_not_met": 0,
+  "confusion": {
+   "met->met": 11,
+   "not_met->not_met": 4,
+   "unknown->unknown": 5
+  }
+ },
+ "test": {
+  "split": "test",
+  "cases": 20,
+  "accuracy": 0.6,
+  "false_not_met": 0,
+  "confusion": {
+   "met->met": 3,
+   "met->unknown": 7,
+   "not_met->not_met": 3,
+   "not_met->unknown": 1,
+   "unknown->unknown": 6
+  }
+ }
+}

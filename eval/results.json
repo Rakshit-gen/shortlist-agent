@@ -1,0 +1,656 @@
+{
+ "conditions": "MacBook (Apple silicon), Python 3.12.14, single process, local SQLite, 20 runs per brief per offline system; as-of 2026-12",
+ "systems": {
+  "baseline": {
+   "per_brief": {
+    "b1_clear": {
+     "recall_seen": 0.8333333333333334,
+     "recall_at_5": 0.8,
+     "precision_at_5": 0.8,
+     "ndcg_at_5": 0.7092912526226147,
+     "violations": 0,
+     "shortlist_size": 5
+    },
+    "b2_vague": {
+     "recall_seen": 1.0,
+     "recall_at_5": 0.6,
+     "precision_at_5": 0.6,
+     "ndcg_at_5": 0.6452034543177448,
+     "violations": 0,
+     "shortlist_size": 5
+    },
+    "b3_complex": {
+     "recall_seen": 1.0,
+     "recall_at_5": 0.75,
+     "precision_at_5": 0.6,
+     "ndcg_at_5": 0.7141267816472816,
+     "violations": 1,
+     "shortlist_size": 5
+    },
+    "b4_hard": {
+     "recall_seen": 1.0,
+     "recall_at_5": 1.0,
+     "precision_at_5": 0.25,
+     "ndcg_at_5": 0.8616869342799657,
+     "violations": 1,
+     "shortlist_size": 4
+    },
+    "b5_transferable": {
+     "recall_seen": 1.0,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 0.9030970842075382,
+     "violations": 0,
+     "shortlist_size": 5
+    }
+   },
+   "overall": {
+    "recall_seen": 0.967,
+    "recall_at_5": 0.83,
+    "precision_at_5": 0.65,
+    "ndcg_at_5": 0.767,
+    "violations": 2,
+    "shortlist_size": 4.8
+   },
+   "runs": 100,
+   "per_run": {
+    "llm_calls": 0.0,
+    "tokens_in": 0.0,
+    "tokens_out": 0.0,
+    "cost_usd": 0.0,
+    "tool_calls": 31.0
+   },
+   "latency_ms": {
+    "median": 4.5,
+    "p95": 9.6
+   }
+  },
+  "improved": {
+   "per_brief": {
+    "b1_clear": {
+     "recall_seen": 0.9166666666666666,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 1.0,
+     "violations": 0,
+     "shortlist_size": 5
+    },
+    "b2_vague": {
+     "recall_seen": 1.0,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 1.0,
+     "violations": 0,
+     "shortlist_size": 5
+    },
+    "b3_complex": {
+     "recall_seen": 1.0,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 0.973494864667227,
+     "violations": 0,
+     "shortlist_size": 4
+    },
+    "b4_hard": {
+     "recall_seen": 1.0,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 0.6576630675781056,
+     "violations": 0,
+     "shortlist_size": 1
+    },
+    "b5_transferable": {
+     "recall_seen": 0.8181818181818182,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 1.0,
+     "violations": 0,
+     "shortlist_size": 5
+    }
+   },
+   "overall": {
+    "recall_seen": 0.947,
+    "recall_at_5": 1.0,
+    "precision_at_5": 1.0,
+    "ndcg_at_5": 0.926,
+    "violations": 0,
+    "shortlist_size": 4
+   },
+   "runs": 100,
+   "per_run": {
+    "llm_calls": 0.0,
+    "tokens_in": 0.0,
+    "tokens_out": 0.0,
+    "cost_usd": 0.0,
+    "tool_calls": 31.8
+   },
+   "latency_ms": {
+    "median": 15.9,
+    "p95": 27.4
+   }
+  },
+  "baseline_llm_judge": {
+   "per_brief": {
+    "b1_clear": {
+     "recall_seen": 0.8333333333333334,
+     "recall_at_5": 0.8,
+     "precision_at_5": 0.8,
+     "ndcg_at_5": 0.8875385049894213,
+     "violations": 0,
+     "shortlist_size": 5
+    },
+    "b2_vague": {
+     "recall_seen": 1.0,
+     "recall_at_5": 0.6,
+     "precision_at_5": 0.6,
+     "ndcg_at_5": 0.5503798396179903,
+     "violations": 0,
+     "shortlist_size": 5
+    },
+    "b3_complex": {
+     "recall_seen": 1.0,
+     "recall_at_5": 0.5,
+     "precision_at_5": 0.6666666666666666,
+     "ndcg_at_5": 0.5423978300477543,
+     "violations": 0,
+     "shortlist_size": 3
+    },
+    "b4_hard": {
+     "recall_seen": 1.0,
+     "recall_at_5": 1.0,
+     "precision_at_5": 0.25,
+     "ndcg_at_5": 0.8616869342799657,
+     "violations": 1,
+     "shortlist_size": 4
+    },
+    "b5_transferable": {
+     "recall_seen": 1.0,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 0.9030970842075382,
+     "violations": 0,
+     "shortlist_size": 5
+    }
+   },
+   "overall": {
+    "recall_seen": 0.967,
+    "recall_at_5": 0.78,
+    "precision_at_5": 0.663,
+    "ndcg_at_5": 0.749,
+    "violations": 1,
+    "shortlist_size": 4.4
+   },
+   "runs": 5,
+   "per_run": {
+    "llm_calls": 10.0,
+    "tokens_in": 6665.6,
+    "tokens_out": 1338.4,
+    "cost_usd": 0.001615,
+    "tool_calls": 31.0
+   },
+   "latency_ms": {
+    "median": 3782.8,
+    "p95": 3871.1
+   }
+  },
+  "improved_llm_policy": {
+   "per_brief": {
+    "b1_clear": {
+     "recall_seen": 0.9166666666666666,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 1.0,
+     "violations": 0,
+     "shortlist_size": 5
+    },
+    "b2_vague": {
+     "recall_seen": 1.0,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 1.0,
+     "violations": 0,
+     "shortlist_size": 5
+    },
+    "b3_complex": {
+     "recall_seen": 1.0,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 0.973494864667227,
+     "violations": 0,
+     "shortlist_size": 4
+    },
+    "b4_hard": {
+     "recall_seen": 1.0,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 0.6576630675781056,
+     "violations": 0,
+     "shortlist_size": 1
+    },
+    "b5_transferable": {
+     "recall_seen": 0.8181818181818182,
+     "recall_at_5": 1.0,
+     "precision_at_5": 1.0,
+     "ndcg_at_5": 1.0,
+     "violations": 0,
+     "shortlist_size": 5
+    }
+   },
+   "overall": {
+    "recall_seen": 0.947,
+    "recall_at_5": 1.0,
+    "precision_at_5": 1.0,
+    "ndcg_at_5": 0.926,
+    "violations": 0,
+    "shortlist_size": 4
+   },
+   "runs": 5,
+   "per_run": {
+    "llm_calls": 4.8,
+    "tokens_in": 2299.0,
+    "tokens_out": 763.4,
+    "cost_usd": 0.000666,
+    "tool_calls": 31.4
+   },
+   "latency_ms": {
+    "median": 1357.4,
+    "p95": 2538.4
+   }
+  }
+ },
+ "evidence": {
+  "baseline_tune": {
+   "accuracy": 0.9492600422832981,
+   "skill_accuracy": 0.9558232931726908,
+   "pairs": 473,
+   "skill_pairs": 249,
+   "misses": [
+    [
+     "b1_clear",
+     "p021",
+     "skill:java",
+     "met",
+     "unknown"
+    ],
+    [
+     "b1_clear",
+     "p021",
+     "skill:kafka",
+     "met",
+     "unknown"
+    ],
+    [
+     "b1_clear",
+     "p050",
+     "skill:kafka",
+     "met",
+     "unknown"
+    ],
+    [
+     "b1_clear",
+     "p160",
+     "location",
+     "not_met",
+     "unknown"
+    ],
+    [
+     "b1_clear",
+     "p177",
+     "years",
+     "not_met",
+     "unknown"
+    ],
+    [
+     "b1_clear",
+     "p240",
+     "skill:kafka",
+     "met",
+     "unknown"
+    ],
+    [
+     "b2_vague",
+     "p065",
+     "skill:python",
+     "met",
+     "unknown"
+    ],
+    [
+     "b2_vague",
+     "p065",
+     "years",
+     "not_met",
+     "met"
+    ],
+    [
+     "b2_vague",
+     "p144",
+     "skill:python",
+     "met",
+     "unknown"
+    ],
+    [
+     "b2_vague",
+     "p177",
+     "years",
+     "met",
+     "unknown"
+    ],
+    [
+     "b2_vague",
+     "p191",
+     "skill:ab_testing",
+     "met",
+     "unknown"
+    ],
+    [
+     "b2_vague",
+     "p260",
+     "skill:ab_testing",
+     "met",
+     "unknown"
+    ],
+    [
+     "b2_vague",
+     "p260",
+     "years",
+     "met",
+     "unknown"
+    ],
+    [
+     "b3_complex",
+     "p008",
+     "leadership",
+     "met",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p019",
+     "leadership",
+     "met",
+     "not_met"
+    ]
+   ]
+  },
+  "baseline_holdout": {
+   "accuracy": 0.924187725631769,
+   "skill_accuracy": 0.950354609929078,
+   "pairs": 277,
+   "skill_pairs": 141,
+   "misses": [
+    [
+     "b1_clear",
+     "p057",
+     "skill:kafka",
+     "met",
+     "unknown"
+    ],
+    [
+     "b1_clear",
+     "p230",
+     "skill:kafka",
+     "met",
+     "unknown"
+    ],
+    [
+     "b2_vague",
+     "p125",
+     "skill:python",
+     "met",
+     "unknown"
+    ],
+    [
+     "b2_vague",
+     "p130",
+     "years",
+     "not_met",
+     "met"
+    ],
+    [
+     "b3_complex",
+     "p061",
+     "leadership",
+     "met",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p083",
+     "leadership",
+     "met",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p102",
+     "leadership",
+     "met",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p102",
+     "years",
+     "not_met",
+     "met"
+    ],
+    [
+     "b3_complex",
+     "p106",
+     "leadership",
+     "met",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p138",
+     "leadership",
+     "met",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p152",
+     "skill:aws|gcp",
+     "met",
+     "unknown"
+    ],
+    [
+     "b3_complex",
+     "p153",
+     "leadership",
+     "met",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p193",
+     "leadership",
+     "met",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p193",
+     "years",
+     "not_met",
+     "unknown"
+    ],
+    [
+     "b3_complex",
+     "p207",
+     "leadership",
+     "met",
+     "not_met"
+    ]
+   ]
+  },
+  "improved_tune": {
+   "accuracy": 1.0,
+   "skill_accuracy": 1.0,
+   "pairs": 473,
+   "skill_pairs": 249,
+   "misses": []
+  },
+  "improved_holdout": {
+   "accuracy": 1.0,
+   "skill_accuracy": 1.0,
+   "pairs": 277,
+   "skill_pairs": 141,
+   "misses": []
+  },
+  "llm_judge_holdout": {
+   "accuracy": 0.8664259927797834,
+   "skill_accuracy": 0.8723404255319149,
+   "pairs": 277,
+   "skill_pairs": 141,
+   "misses": [
+    [
+     "b1_clear",
+     "p057",
+     "skill:kafka",
+     "met",
+     "unknown"
+    ],
+    [
+     "b1_clear",
+     "p106",
+     "skill:java",
+     "unknown",
+     "met"
+    ],
+    [
+     "b1_clear",
+     "p230",
+     "skill:kafka",
+     "met",
+     "unknown"
+    ],
+    [
+     "b2_vague",
+     "p010",
+     "skill:sql",
+     "not_met",
+     "met"
+    ],
+    [
+     "b2_vague",
+     "p125",
+     "skill:sql",
+     "not_met",
+     "met"
+    ],
+    [
+     "b2_vague",
+     "p125",
+     "skill:python",
+     "met",
+     "unknown"
+    ],
+    [
+     "b2_vague",
+     "p130",
+     "years",
+     "not_met",
+     "met"
+    ],
+    [
+     "b3_complex",
+     "p061",
+     "exclusion:research_only",
+     "unknown",
+     "met"
+    ],
+    [
+     "b3_complex",
+     "p068",
+     "exclusion:research_only",
+     "unknown",
+     "met"
+    ],
+    [
+     "b3_complex",
+     "p083",
+     "exclusion:research_only",
+     "unknown",
+     "met"
+    ],
+    [
+     "b3_complex",
+     "p102",
+     "skill:production_ml",
+     "unknown",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p102",
+     "skill:aws|gcp",
+     "unknown",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p102",
+     "leadership",
+     "unknown",
+     "not_met"
+    ],
+    [
+     "b3_complex",
+     "p102",
+     "years",
+     "not_met",
+     "met"
+    ],
+    [
+     "b3_complex",
+     "p102",
+     "exclusion:research_only",
+     "unknown",
+     "met"
+    ]
+   ]
+  }
+ },
+ "requirement_extraction": {
+  "rules": {
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "llm_only": {
+   "precision": 0.6410256410256411,
+   "recall": 0.8064516129032258
+  },
+  "hybrid": {
+   "precision": 1.0,
+   "recall": 1.0
+  }
+ },
+ "live_conditions": "openai/gpt-oss-20b via https://api.groq.com/openai/v1, 1 runs per brief, prices in/out per M: 0.17/0.36 USD",
+ "paraphrase_llm": {
+  "dev": {
+   "split": "dev",
+   "cases": 20,
+   "accuracy": 1.0,
+   "false_not_met": 0,
+   "confusion": {
+    "met->met": 11,
+    "not_met->not_met": 4,
+    "unknown->unknown": 5
+   }
+  },
+  "test": {
+   "split": "test",
+   "cases": 20,
+   "accuracy": 0.95,
+   "false_not_met": 0,
+   "confusion": {
+    "met->met": 10,
+    "not_met->not_met": 3,
+    "not_met->unknown": 1,
+    "unknown->unknown": 6
+   }
+  }
+ }
+}
