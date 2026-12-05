@@ -1,0 +1,2126 @@
+{
+ "as_of": "2026-12",
+ "labeller": "rubric applied to generator record (data/label.py)",
+ "briefs": {
+  "b1_clear": {
+   "requirements": [
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "java"
+     ],
+     "id": "skill:java"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "kafka"
+     ],
+     "id": "skill:kafka"
+    },
+    {
+     "kind": "location",
+     "strength": "must",
+     "any_of": [
+      "bengaluru"
+     ],
+     "id": "location"
+    },
+    {
+     "kind": "years",
+     "strength": "must",
+     "min": 5,
+     "max": 8,
+     "id": "years"
+    },
+    {
+     "kind": "company_type",
+     "strength": "prefer",
+     "value": "product",
+     "id": "company_type:product"
+    },
+    {
+     "kind": "skill",
+     "strength": "prefer",
+     "any_of": [
+      "distributed_systems"
+     ],
+     "id": "skill:distributed_systems"
+    }
+   ],
+   "clarified": null,
+   "all_relevant": [
+    "p040",
+    "p042",
+    "p073",
+    "p106",
+    "p115",
+    "p158",
+    "p188",
+    "p199",
+    "p201",
+    "p207",
+    "p215",
+    "p226"
+   ],
+   "labels": [
+    {
+     "profile_id": "p011",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p021",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:java": "unknown",
+      "skill:kafka": "unknown",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p025",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:java": "not_met",
+      "skill:kafka": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p040",
+     "relevance": 3,
+     "split": "holdout",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p042",
+     "relevance": 2,
+     "split": "holdout",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p050",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "unknown",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p057",
+     "relevance": 1,
+     "split": "holdout",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "unknown",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p068",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:java": "not_met",
+      "skill:kafka": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p106",
+     "relevance": 3,
+     "split": "holdout",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p109",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "not_met",
+      "location": "met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p115",
+     "relevance": 2,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p124",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:java": "not_met",
+      "skill:kafka": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p146",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p154",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "not_met",
+      "location": "met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p160",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "unknown",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p163",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:java": "not_met",
+      "skill:kafka": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p173",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:java": "not_met",
+      "skill:kafka": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p177",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "unknown"
+     }
+    },
+    {
+     "profile_id": "p188",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p190",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:java": "not_met",
+      "skill:kafka": "not_met",
+      "location": "met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p199",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p201",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p207",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p215",
+     "relevance": 3,
+     "split": "holdout",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p221",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p225",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:java": "not_met",
+      "skill:kafka": "not_met",
+      "location": "met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p226",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p230",
+     "relevance": 1,
+     "split": "holdout",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "unknown",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p240",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:java": "met",
+      "skill:kafka": "unknown",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p248",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:java": "not_met",
+      "skill:kafka": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    }
+   ]
+  },
+  "b2_vague": {
+   "requirements": [
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "sql"
+     ],
+     "id": "skill:sql"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "python"
+     ],
+     "id": "skill:python"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "ab_testing"
+     ],
+     "id": "skill:ab_testing"
+    },
+    {
+     "kind": "location",
+     "strength": "must",
+     "any_of": [
+      "bengaluru",
+      "remote"
+     ],
+     "id": "location"
+    },
+    {
+     "kind": "years",
+     "strength": "must",
+     "min": 3,
+     "id": "years"
+    },
+    {
+     "kind": "skill",
+     "strength": "prefer",
+     "any_of": [
+      "tableau"
+     ],
+     "id": "skill:tableau"
+    }
+   ],
+   "clarified": "Data analyst for the growth team. Must have SQL, Python and A/B testing. Bengaluru or remote, 3+ years. Tableau is a plus.",
+   "all_relevant": [
+    "p020",
+    "p038",
+    "p062",
+    "p105",
+    "p121",
+    "p145",
+    "p185"
+   ],
+   "labels": [
+    {
+     "profile_id": "p008",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "not_met",
+      "skill:ab_testing": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p010",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p012",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p020",
+     "relevance": 2,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p038",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p045",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p056",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "not_met",
+      "skill:python": "met",
+      "skill:ab_testing": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p062",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p065",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "unknown",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p067",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:sql": "not_met",
+      "skill:python": "not_met",
+      "skill:ab_testing": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p083",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p091",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "not_met",
+      "skill:ab_testing": "met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p102",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p105",
+     "relevance": 2,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p121",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p123",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "not_met",
+      "skill:python": "not_met",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p125",
+     "relevance": 1,
+     "split": "holdout",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "unknown",
+      "skill:ab_testing": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p130",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:sql": "not_met",
+      "skill:python": "met",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p139",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "not_met",
+      "skill:python": "met",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p144",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "unknown",
+      "skill:ab_testing": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p145",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p146",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "not_met",
+      "skill:ab_testing": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p165",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p177",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "not_met",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "unknown"
+     }
+    },
+    {
+     "profile_id": "p181",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p185",
+     "relevance": 2,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p191",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "unknown",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p216",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p232",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "not_met",
+      "skill:ab_testing": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p260",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:sql": "met",
+      "skill:python": "met",
+      "skill:ab_testing": "unknown",
+      "location": "met",
+      "years": "unknown"
+     }
+    }
+   ]
+  },
+  "b3_complex": {
+   "requirements": [
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "python"
+     ],
+     "id": "skill:python"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "production_ml"
+     ],
+     "id": "skill:production_ml"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "aws",
+      "gcp"
+     ],
+     "id": "skill:aws|gcp"
+    },
+    {
+     "kind": "leadership",
+     "strength": "must",
+     "min": 3,
+     "id": "leadership"
+    },
+    {
+     "kind": "location",
+     "strength": "must",
+     "any_of": [
+      "hyderabad",
+      "remote"
+     ],
+     "id": "location"
+    },
+    {
+     "kind": "years",
+     "strength": "must",
+     "min": 8,
+     "id": "years"
+    },
+    {
+     "kind": "exclusion",
+     "strength": "must",
+     "value": "research_only",
+     "id": "exclusion:research_only"
+    },
+    {
+     "kind": "skill",
+     "strength": "prefer",
+     "any_of": [
+      "recommender"
+     ],
+     "id": "skill:recommender"
+    }
+   ],
+   "clarified": null,
+   "all_relevant": [
+    "p056",
+    "p131",
+    "p163",
+    "p173"
+   ],
+   "labels": [
+    {
+     "profile_id": "p008",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "not_met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "not_met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p015",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "met",
+      "leadership": "not_met",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "not_met"
+     }
+    },
+    {
+     "profile_id": "p019",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "not_met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "not_met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p029",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "not_met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p056",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "met",
+      "skill:aws|gcp": "met",
+      "leadership": "met",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p061",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "not_met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p068",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "not_met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "not_met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p076",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "not_met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "not_met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p077",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "not_met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p083",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "not_met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p090",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p102",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p106",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "not_met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "not_met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p129",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "met",
+      "skill:aws|gcp": "met",
+      "leadership": "not_met",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p131",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "met",
+      "skill:aws|gcp": "met",
+      "leadership": "met",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p134",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "unknown",
+      "skill:aws|gcp": "met",
+      "leadership": "met",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p138",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "not_met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p151",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p152",
+     "relevance": 1,
+     "split": "holdout",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "met",
+      "skill:aws|gcp": "unknown",
+      "leadership": "met",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p153",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p163",
+     "relevance": 2,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "met",
+      "skill:aws|gcp": "met",
+      "leadership": "met",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p173",
+     "relevance": 2,
+     "split": "holdout",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "met",
+      "skill:aws|gcp": "met",
+      "leadership": "met",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p193",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "met",
+      "skill:aws|gcp": "met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "unknown",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p204",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "not_met",
+      "exclusion:research_only": "not_met"
+     }
+    },
+    {
+     "profile_id": "p207",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "not_met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "not_met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p209",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "unknown",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p227",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "met",
+      "years": "not_met",
+      "exclusion:research_only": "not_met"
+     }
+    },
+    {
+     "profile_id": "p230",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "not_met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "not_met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p246",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "met",
+      "skill:aws|gcp": "met",
+      "leadership": "unknown",
+      "location": "met",
+      "years": "met",
+      "exclusion:research_only": "met"
+     }
+    },
+    {
+     "profile_id": "p260",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:python": "met",
+      "skill:production_ml": "not_met",
+      "skill:aws|gcp": "not_met",
+      "leadership": "not_met",
+      "location": "not_met",
+      "years": "unknown",
+      "exclusion:research_only": "met"
+     }
+    }
+   ]
+  },
+  "b4_hard": {
+   "requirements": [
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "rust"
+     ],
+     "id": "skill:rust"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "firmware"
+     ],
+     "id": "skill:firmware"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "iso26262"
+     ],
+     "id": "skill:iso26262"
+    },
+    {
+     "kind": "location",
+     "strength": "must",
+     "any_of": [
+      "pune"
+     ],
+     "id": "location"
+    },
+    {
+     "kind": "years",
+     "strength": "must",
+     "min": 6,
+     "id": "years"
+    }
+   ],
+   "clarified": null,
+   "all_relevant": [
+    "p071"
+   ],
+   "labels": [
+    {
+     "profile_id": "p003",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p005",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p016",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p021",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p025",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p035",
+     "relevance": 1,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "unknown",
+      "skill:firmware": "met",
+      "skill:iso26262": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p043",
+     "relevance": 1,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "met",
+      "skill:firmware": "met",
+      "skill:iso26262": "met",
+      "location": "unknown",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p048",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "met",
+      "skill:iso26262": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p056",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p071",
+     "relevance": 2,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "met",
+      "skill:firmware": "met",
+      "skill:iso26262": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p076",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p086",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p092",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p093",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p108",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "met",
+      "skill:iso26262": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p111",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p114",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p133",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p152",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p157",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:rust": "met",
+      "skill:firmware": "met",
+      "skill:iso26262": "unknown",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p166",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p171",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p182",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p191",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p200",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "met",
+      "skill:firmware": "met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p205",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p206",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "met",
+      "skill:iso26262": "not_met",
+      "location": "met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p211",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p248",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p258",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:rust": "not_met",
+      "skill:firmware": "not_met",
+      "skill:iso26262": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    }
+   ]
+  },
+  "b5_transferable": {
+   "requirements": [
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "linux"
+     ],
+     "id": "skill:linux"
+    },
+    {
+     "kind": "skill",
+     "strength": "must",
+     "any_of": [
+      "terraform",
+      "pulumi",
+      "cloudformation",
+      "ansible"
+     ],
+     "id": "skill:ansible|cloudformation|pulumi|terraform"
+    },
+    {
+     "kind": "location",
+     "strength": "must",
+     "any_of": [
+      "bengaluru",
+      "remote"
+     ],
+     "id": "location"
+    },
+    {
+     "kind": "years",
+     "strength": "must",
+     "min": 4,
+     "id": "years"
+    },
+    {
+     "kind": "skill",
+     "strength": "prefer",
+     "any_of": [
+      "kubernetes"
+     ],
+     "id": "skill:kubernetes"
+    },
+    {
+     "kind": "skill",
+     "strength": "prefer",
+     "any_of": [
+      "terraform"
+     ],
+     "id": "skill:terraform"
+    }
+   ],
+   "clarified": "Kubernetes can be learned on the job. Must have production Linux and an infrastructure-as-code tool (Terraform, Pulumi, CloudFormation or Ansible). Bengaluru or remote, 4+ years.",
+   "all_relevant": [
+    "p031",
+    "p052",
+    "p085",
+    "p093",
+    "p099",
+    "p141",
+    "p194",
+    "p209",
+    "p214",
+    "p218",
+    "p237"
+   ],
+   "labels": [
+    {
+     "profile_id": "p001",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "not_met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p006",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:linux": "not_met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p031",
+     "relevance": 3,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p036",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p041",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p052",
+     "relevance": 3,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p053",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p060",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:linux": "not_met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "not_met",
+      "years": "unknown"
+     }
+    },
+    {
+     "profile_id": "p066",
+     "relevance": 1,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "unknown",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p076",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "not_met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p084",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "not_met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p085",
+     "relevance": 3,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p093",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p099",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p117",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:linux": "not_met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p130",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p138",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p141",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p142",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p165",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:linux": "not_met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p171",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p194",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p214",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p218",
+     "relevance": 2,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p223",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "not_met",
+      "years": "not_met"
+     }
+    },
+    {
+     "profile_id": "p224",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:linux": "not_met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p225",
+     "relevance": 1,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "unknown",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p237",
+     "relevance": 3,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p242",
+     "relevance": 0,
+     "split": "tune",
+     "must": {
+      "skill:linux": "met",
+      "skill:ansible|cloudformation|pulumi|terraform": "met",
+      "location": "not_met",
+      "years": "met"
+     }
+    },
+    {
+     "profile_id": "p247",
+     "relevance": 0,
+     "split": "holdout",
+     "must": {
+      "skill:linux": "not_met",
+      "skill:ansible|cloudformation|pulumi|terraform": "not_met",
+      "location": "not_met",
+      "years": "met"
+     }
+    }
+   ]
+  }
+ }
+}

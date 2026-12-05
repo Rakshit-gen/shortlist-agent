@@ -1,0 +1,22 @@
+[
+ {
+  "id": "b1_clear",
+  "text": "Senior backend engineer in Bengaluru, 5-8 years, strong Java and Kafka, preferably product engineering experience, with experience building scalable distributed systems."
+ },
+ {
+  "id": "b2_vague",
+  "text": "We need a strong data person to help our growth team make better decisions. Should be senior-ish and good with numbers."
+ },
+ {
+  "id": "b3_complex",
+  "text": "Staff ML engineer in Hyderabad or remote within India, 8+ years. Must have shipped production ML systems in Python and led a team of at least 3 engineers. AWS or GCP required. Recommender systems experience preferred. Not looking for pure research profiles."
+ },
+ {
+  "id": "b4_hard",
+  "text": "Senior embedded software engineer in Pune, 6+ years, with Rust in production firmware and ISO 26262 functional safety experience."
+ },
+ {
+  "id": "b5_transferable",
+  "text": "Site reliability engineer in Bengaluru or remote, 4+ years, with Kubernetes and Terraform. Happy to consider strong Linux sysadmins or DevOps engineers who have run large fleets and can pick up Kubernetes on the job."
+ }
+]
